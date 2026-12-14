@@ -1,0 +1,25 @@
+01:00 started worker 1 on GPU-bc868077
+01:00 {'sens': 0, 'screen': 0, 'gen': 0, 'test': 0} workers 1
+01:00 started worker 2 on GPU-f11c2303
+01:00 worker ended rc 75
+01:01 started worker 3 on GPU-f11c2303
+01:01 worker ended rc 75
+01:01 {'sens': 6, 'screen': 0, 'gen': 0, 'test': 0} workers 0
+01:02 started worker 1 on GPU-bc868077
+01:07 {'sens': 53, 'screen': 0, 'gen': 0, 'test': 0} workers 1
+01:07 wrote tables.pt
+01:11 started worker 2 on GPU-f4871bda
+01:12 {'sens': 64, 'screen': 23, 'gen': 0, 'test': 0} workers 2
+shortlist [('joint:full', 0.1377), ('joint:shrunk', 0.1552), ('headkv:fisher', 0.1889), ('joint:factor', 0.1943)] F 0.0744
+01:16 wrote shortlist.json
+01:17 {'sens': 64, 'screen': 64, 'gen': 10, 'test': 0} workers 2
+01:17 started worker 3 on GPU-384b6377
+01:18 started worker 4 on GPU-24d15e85
+selection joint:full joint:shrunk pos:sink63
+01:21 wrote selection.json
+01:22 {'sens': 64, 'screen': 64, 'gen': 64, 'test': 17} workers 4
+01:27 {'sens': 64, 'screen': 64, 'gen': 64, 'test': 118} workers 4
+01:32 {'sens': 64, 'screen': 64, 'gen': 64, 'test': 223} workers 4
+01:37 {'sens': 64, 'screen': 64, 'gen': 64, 'test': 324} workers 4
+01:42 {'sens': 64, 'screen': 64, 'gen': 64, 'test': 426} workers 4
+01:46 finished {'sens': 64, 'screen': 64, 'gen': 64, 'test': 512}

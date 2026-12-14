@@ -1,0 +1,31 @@
+{
+ "S1": "joint:full",
+ "S2": "joint:shrunk",
+ "SPos": "pos:sink63",
+ "test": [
+  [
+   "joint:full",
+   0.05
+  ],
+  [
+   "joint:shrunk",
+   0.05
+  ],
+  [
+   "pos:sink63",
+   0.05
+  ],
+  [
+   "joint:full",
+   0.1
+  ],
+  [
+   "joint:full",
+   0.25
+  ],
+  [
+   "SR",
+   0.05
+  ]
+ ]
+}
