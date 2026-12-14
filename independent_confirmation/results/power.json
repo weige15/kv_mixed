@@ -1,0 +1,202 @@
+{
+ "D-A em": {
+  "rho_title": 0.0,
+  "rho_article": 0.03876096880150325,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0,
+    "ci_half_width": 2.317606945809481,
+    "power_2pt": 0.39411869170055036
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0,
+    "ci_half_width": 1.8010297953209065,
+    "power_2pt": 0.5857136779881734
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.4221086610681188,
+    "power_2pt": 0.7871205754766682
+   }
+  }
+ },
+ "D-A f1": {
+  "rho_title": 0.048958148057705306,
+  "rho_article": 0.005153512350509315,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.2288711623394686,
+    "ci_half_width": 1.9841843215560897,
+    "power_2pt": 0.5062323851430305
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0499722556304223,
+    "ci_half_width": 1.425275641056923,
+    "power_2pt": 0.7853368980972666
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.1609479525269726,
+    "power_2pt": 0.9216928821350661
+   }
+  }
+ },
+ "C-A em": {
+  "rho_title": 0.0,
+  "rho_article": 0.031728560136517765,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0,
+    "ci_half_width": 2.1955392968698146,
+    "power_2pt": 0.4307120316853177
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0,
+    "ci_half_width": 1.7061701068898625,
+    "power_2pt": 0.6321463784423548
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.3472066328759789,
+    "power_2pt": 0.828873843676259
+   }
+  }
+ },
+ "C-A f1": {
+  "rho_title": 0.02428359511281272,
+  "rho_article": 0.04223559286087682,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.1094827181294096,
+    "ci_half_width": 1.7352848297196752,
+    "power_2pt": 0.6175281238138115
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0239047083151587,
+    "ci_half_width": 1.2954521707128246,
+    "power_2pt": 0.8567815020485137
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.0388705709784642,
+    "power_2pt": 0.9651094198963007
+   }
+  }
+ },
+ "D-Dyn em": {
+  "rho_title": 0.014424815396797316,
+  "rho_article": 0.04089570528963855,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0651180723162814,
+    "ci_half_width": 1.8102881017606174,
+    "power_2pt": 0.581370652580393
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0142180295791174,
+    "ci_half_width": 1.3727631018759263,
+    "power_2pt": 0.8147546557058459
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.094138845119674,
+    "power_2pt": 0.9476760350905166
+   }
+  }
+ },
+ "D-Dyn f1": {
+  "rho_title": 0.00019637608988411944,
+  "rho_article": 0.05246018736496549,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0008767613981482,
+    "ci_half_width": 1.351597908606345,
+    "power_2pt": 0.8264606731750971
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0001914340988496,
+    "ci_half_width": 1.0499772456605798,
+    "power_2pt": 0.961919954401592
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 0.8291780283359339,
+    "power_2pt": 0.9971762337694073
+   }
+  }
+ },
+ "D-U4 em": {
+  "rho_title": 0.0,
+  "rho_article": 0.06227106227106227,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0,
+    "ci_half_width": 2.283636484247549,
+    "power_2pt": 0.40383244228596965
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0,
+    "ci_half_width": 1.7746310940465306,
+    "power_2pt": 0.5982847194597233
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 1.4012640188413363,
+    "power_2pt": 0.7988369754047107
+   }
+  }
+ },
+ "D-U4 f1": {
+  "rho_title": 0.0,
+  "rho_article": -0.03344339603057295,
+  "sets": {
+   "validation": {
+    "pairs": 186,
+    "titles": 45,
+    "design_effect_title": 1.0,
+    "ci_half_width": 1.5651333152797822,
+    "power_2pt": 0.7069784420501426
+   },
+   "train_unused": {
+    "pairs": 308,
+    "titles": 200,
+    "design_effect_title": 1.0,
+    "ci_half_width": 1.216276875405948,
+    "power_2pt": 0.896696491026548
+   },
+   "combined": {
+    "pairs": 494,
+    "ci_half_width": 0.9603827117493494,
+    "power_2pt": 0.983068788155386
+   }
+  }
+ }
+}

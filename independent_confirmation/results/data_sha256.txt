@@ -1,0 +1,2 @@
+9b92a3aea591141c4b49cdaa673c73f8ad414324cace3c4b5660650b900645f7  work/confirm.pt
+c461289f020bcb7aa8ba4bbc78ffe9417c1fcb503741d2a524ab465bfc4e60d5  manifest.csv
