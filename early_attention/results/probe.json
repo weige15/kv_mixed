@@ -1,0 +1,123 @@
+{
+ "articles": [
+  {
+   "seconds": 15.36820125579834,
+   "na": 3757,
+   "B": 165,
+   "trim": 33,
+   "pred_differ": {
+    "A": 0,
+    "D": 0
+   },
+   "max_kl_diff": {
+    "A": 0.0,
+    "D": 0.0
+   },
+   "e32_cells_differ": 0,
+   "res": {
+    "C": {
+     "em": 0.375,
+     "kl": 0.06530297547578812,
+     "shared": 0.6942501068115234
+    },
+    "E4": {
+     "em": 0.375,
+     "kl": 0.3902635984122753,
+     "shared": 0.30909091234207153
+    },
+    "E8": {
+     "em": 0.375,
+     "kl": 0.3973553106188774,
+     "shared": 0.41969695687294006
+    },
+    "E16": {
+     "em": 0.5,
+     "kl": 0.07178078521974385,
+     "shared": 0.9068182110786438
+    },
+    "D": {
+     "em": 0.5,
+     "kl": 0.09120564814656973,
+     "shared": 1.0
+    },
+    "A": {
+     "em": 0.125,
+     "kl": 0.30677272751927376,
+     "shared": 0.06509233266115189
+    }
+   }
+  },
+  {
+   "seconds": 11.224211692810059,
+   "na": 3651,
+   "B": 158,
+   "trim": 33,
+   "pred_differ": {
+    "A": 0,
+    "D": 0
+   },
+   "max_kl_diff": {
+    "A": 0.0,
+    "D": 0.0
+   },
+   "e32_cells_differ": 0,
+   "res": {
+    "C": {
+     "em": 0.125,
+     "kl": 0.3648620890453458,
+     "shared": 0.705958902835846
+    },
+    "E4": {
+     "em": 0.125,
+     "kl": 0.6583308596163988,
+     "shared": 0.31012657284736633
+    },
+    "E8": {
+     "em": 0.125,
+     "kl": 0.7784218229353428,
+     "shared": 0.4960443079471588
+    },
+    "E16": {
+     "em": 0.125,
+     "kl": 0.21877279924228787,
+     "shared": 0.892405092716217
+    },
+    "D": {
+     "em": 0.125,
+     "kl": 0.24485392309725285,
+     "shared": 1.0
+    },
+    "A": {
+     "em": 0.125,
+     "kl": 0.6080875815823674,
+     "shared": 0.06488887220621109
+    }
+   }
+  }
+ ],
+ "causality": {
+  "4": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  },
+  "8": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  },
+  "16": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  }
+ },
+ "local_layer_equals_single_layer_construction": true,
+ "local_distinct_layer_masks": 31,
+ "per_layer_sum_vs_original_max_rel": 0.00016038314788602293,
+ "peak_gib": 19.504967212677002,
+ "passed": true
+}
