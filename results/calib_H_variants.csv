@@ -1,0 +1,1025 @@
+article,question,variant,prediction,em,f1,gold_top1,kl
+0,0,H:front,Typically shorter and simpler in structure than most eukaryotic genes.,0.0,0.3333333333333333,0.5,0.2190752625465393
+0,0,H:back,Typically shorter and simpler in structure than most eukaryotic genes.,0.0,0.3333333333333333,0.5,0.11756899952888489
+0,0,H:split,Typically shorter and simpler in structure than most eukaryotic genes.,0.0,0.3333333333333333,0.5,0.0785134807229042
+0,0,H:even,Typically shorter and simpler in structure than most eukaryotic genes.,0.0,0.3333333333333333,0.5,0.21509785950183868
+0,1,H:front,"formation through mutation of ""cryptic"" transcription start sites that introduce a new open reading frame in a region of the genome",0.0,0.0,0.875,0.014989666640758514
+0,1,H:back,"formation through mutation of ""cryptic"" transcription start sites that introduce a new open reading frame in a region of the genome",0.0,0.0,0.875,0.00935641024261713
+0,1,H:split,"formation through mutation of ""cryptic"" transcription start sites that introduce a new open reading frame in a region of the genome",0.0,0.0,0.875,0.011292866431176662
+0,1,H:even,"formation through mutation of ""cryptic"" transcription start sites that introduce a new open reading frame in a region of the genome",0.0,0.0,0.875,0.01013061311095953
+0,2,H:front,"Document 11: On April 26, 1988, about 500 people participated in a march organized by the",0.0,0.0,1.0,0.03479839488863945
+0,2,H:back,Ukrainian Cultural Club.,1.0,1.0,1.0,0.07237166166305542
+0,2,H:split,Ukrainian Cultural Club.,1.0,1.0,1.0,0.025472192093729973
+0,2,H:even,Ukrainian Cultural Club,1.0,1.0,1.0,0.10827483981847763
+0,3,H:front,Kiev's Khreschatyk Street.,1.0,1.0,1.0,0.03649764880537987
+0,3,H:back,Kiev's Khreschatyk Street.,1.0,1.0,1.0,0.059654220938682556
+0,3,H:split,Kiev's Khreschatyk Street.,1.0,1.0,1.0,0.030562808737158775
+0,3,H:even,Kiev's Khreschatyk Street.,1.0,1.0,1.0,0.05347110703587532
+1,0,H:front,"cooler, though fossils of land plants are known from this time.",0.0,0.16666666666666666,1.0,0.248947873711586
+1,0,H:back,A cooler climate.,0.0,0.6666666666666666,0.5,0.3268184959888458
+1,0,H:split,"The climate of Gondwana was cooler, though fossils of land plants are known from this time.",0.0,0.125,0.5,0.2218238115310669
+1,0,H:even,A cooler climate.,0.0,0.6666666666666666,0.5,0.26048094034194946
+1,1,H:front,The Northern Hemisphere.,0.0,0.6666666666666666,0.0,0.16460131108760834
+1,1,H:back,The Northern Hemisphere.,0.0,0.6666666666666666,0.0,0.4287909269332886
+1,1,H:split,The Northern Hemisphere.,0.0,0.6666666666666666,0.0,0.17613448202610016
+1,1,H:even,The Northern Hemisphere.,0.0,0.6666666666666666,0.0,0.25675246119499207
+1,2,H:front,Destot's space (between the capitate and lunate bones).,0.0,0.18181818181818182,0.800000011920929,0.2803398370742798
+1,2,H:back,fracturing any bones.,0.0,0.8571428571428571,0.800000011920929,0.12898080050945282
+1,2,H:split,Destot's space (between the capitate and lunate bones).,0.0,0.18181818181818182,0.800000011920929,0.18689750134944916
+1,2,H:even,Ropes may have also been used to fasten the hands in addition to the use of nails.,0.0,0.0,0.800000011920929,0.20222344994544983
+1,3,H:front,Ropes may have also been used to fasten the hands in addition to the use of nails.,0.0,0.125,1.0,0.04104899987578392
+1,3,H:back,Ropes may have also been used to fasten the hands in addition to the use of nails.,0.0,0.125,1.0,0.06886950880289078
+1,3,H:split,Ropes may have also been used to fasten the hands in addition to the use of nails.,0.0,0.125,1.0,0.09973393380641937
+1,3,H:even,Ropes may have also been used to fasten the hands in addition to the use of nails.,0.0,0.125,1.0,0.09222464263439178
+2,0,H:front,aes cyprium (metal of Cyprus),0.0,0.0,0.3333333432674408,0.08392971009016037
+2,0,H:back,aes cyprium (metal of Cyprus),0.0,0.0,0.3333333432674408,0.02853880636394024
+2,0,H:split,aes cyprium (metal of Cyprus),0.0,0.0,0.3333333432674408,0.05231909453868866
+2,0,H:even,aes cyprium (metal of Cyprus),0.0,0.0,0.3333333432674408,0.06963620334863663
+2,1,H:front,verdigris,0.0,0.6666666666666666,0.75,0.028717247769236565
+2,1,H:back,verdigris (or patina),0.0,0.4,0.75,0.041711777448654175
+2,1,H:split,verdigris,0.0,0.6666666666666666,0.75,0.026246195659041405
+2,1,H:even,verdigris,0.0,0.6666666666666666,0.75,0.024381253868341446
+2,2,H:front,"A non-motorized parade through downtown Tucson featuring many floats, sculptures, and memorials.",0.0,0.16666666666666666,0.75,0.0307440385222435
+2,2,H:back,"A non-motorized parade through downtown Tucson featuring many floats, sculptures, and memorials.",0.0,0.16666666666666666,0.75,0.02654796466231346
+2,2,H:split,"A non-motorized parade through downtown Tucson featuring many floats, sculptures, and memorials.",0.0,0.16666666666666666,0.75,0.015201066620647907
+2,2,H:even,"A non-motorized parade through downtown Tucson featuring many floats, sculptures, and memorials.",0.0,0.16666666666666666,0.75,0.07075107097625732
+2,3,H:front,an urn in which written prayers have been collected from participants and spectators.,1.0,1.0,1.0,0.013791563920676708
+2,3,H:back,An urn in which written prayers have been collected from participants and spectators.,1.0,1.0,0.9230769872665405,0.0040833051316440105
+2,3,H:split,an urn in which written prayers have been collected from participants and spectators.,1.0,1.0,1.0,0.002467086771503091
+2,3,H:even,An urn in which written prayers have been collected from participants and spectators.,1.0,1.0,0.9230769872665405,0.006720155943185091
+3,0,H:front,The Trưng Sisters of Vietnam.,1.0,1.0,1.0,0.014296612702310085
+3,0,H:back,The Trưng Sisters of Vietnam.,1.0,1.0,1.0,0.008956610225141048
+3,0,H:split,The Trưng Sisters of Vietnam.,1.0,1.0,1.0,0.006349344737827778
+3,0,H:even,The Trưng Sisters of Vietnam.,1.0,1.0,1.0,0.01688716933131218
+3,1,H:front,AD 49.,1.0,1.0,1.0,0.014486736617982388
+3,1,H:back,AD 49,1.0,1.0,1.0,0.008354850113391876
+3,1,H:split,AD 49.,1.0,1.0,1.0,0.007275693118572235
+3,1,H:even,AD 49.,1.0,1.0,1.0,0.0045157307758927345
+3,2,H:front,The Lotus Sutra is a Mahayana sutra.,0.0,0.3333333333333333,0.6666666865348816,0.12153519690036774
+3,2,H:back,The Lotus Sutra is a Mahayana sutra.,0.0,0.3333333333333333,0.6666666865348816,0.07475621998310089
+3,2,H:split,The Lotus Sutra is a Mahayana sutra.,0.0,0.3333333333333333,0.6666666865348816,0.08555474132299423
+3,2,H:even,The Lotus Sutra is a Mahayana sutra.,0.0,0.3333333333333333,0.6666666865348816,0.08809876441955566
+3,3,H:front,Amitābha.,1.0,1.0,1.0,0.0017775902524590492
+3,3,H:back,Amitābha.,1.0,1.0,1.0,0.0014030470047146082
+3,3,H:split,Amitābha.,1.0,1.0,1.0,0.0020414392929524183
+3,3,H:even,Amitābha.,1.0,1.0,1.0,0.0002941994462162256
+4,0,H:front,"Brooklyn, New York.",1.0,1.0,1.0,0.13483640551567078
+4,0,H:back,"Brooklyn, New York.",1.0,1.0,1.0,0.1089375838637352
+4,0,H:split,"Brooklyn, New York.",1.0,1.0,1.0,0.07981323450803757
+4,0,H:even,"Brooklyn, New York.",1.0,1.0,1.0,0.0714275985956192
+4,1,H:front,more than 8.2 million adherents.,0.0,0.8888888888888888,1.0,0.008864185772836208
+4,1,H:back,more than 8.2 million,1.0,1.0,1.0,0.02098016068339348
+4,1,H:split,more than 8.2 million,1.0,1.0,1.0,0.017513446509838104
+4,1,H:even,more than 8.2 million,1.0,1.0,1.0,0.017006641253829002
+4,2,H:front,"""microwave circuits""",1.0,1.0,0.6666666865348816,0.08128347992897034
+4,2,H:back,radio-frequency and fast switching circuits,0.0,0.2857142857142857,0.6666666865348816,0.055196043103933334
+4,2,H:split,radio-frequency and fast switching circuits,0.0,0.2857142857142857,0.6666666865348816,0.04547814652323723
+4,2,H:even,"""microwave circuits""",1.0,1.0,0.6666666865348816,0.03711487352848053
+4,3,H:front,solid copper,0.0,0.6666666666666666,0.5,0.02080363780260086
+4,3,H:back,solid copper,0.0,0.6666666666666666,0.5,0.010197846218943596
+4,3,H:split,solid copper,0.0,0.6666666666666666,0.5,0.00853333156555891
+4,3,H:even,solid copper,0.0,0.6666666666666666,0.5,0.006440664175897837
+5,0,H:front,By 1916.,0.0,0.6666666666666666,0.5,0.023862430825829506
+5,0,H:back,1916,1.0,1.0,1.0,0.09012898802757263
+5,0,H:split,By 1916.,0.0,0.6666666666666666,0.5,0.026857890188694
+5,0,H:even,By 1916.,0.0,0.6666666666666666,0.5,0.0058187139220535755
+5,1,H:front,"""Geography alone was not a sufficient explanation of the terms, he believed. If the Ottoman Empire had been a sick",0.0,0.6666666666666666,0.9090909361839294,0.0013222370762377977
+5,1,H:back,"""the eastern question""",0.0,0.0,0.9090909361839294,0.004644090309739113
+5,1,H:split,"""Geography alone was not a sufficient explanation of the terms, he believed.""",0.0,0.8888888888888888,0.9090909361839294,0.004923664033412933
+5,1,H:even,"""the Ottoman Empire had been a sick man""",0.0,0.0,0.9090909361839294,0.007589427754282951
+5,2,H:front,The Communist Party.,0.0,0.6666666666666666,0.5,0.004673887509852648
+5,2,H:back,The Communist Party.,0.0,0.6666666666666666,0.5,0.009794307872653008
+5,2,H:split,The Communist Party.,0.0,0.6666666666666666,0.5,0.007403611205518246
+5,2,H:even,The Communist Party.,0.0,0.6666666666666666,0.5,0.010784397833049297
+5,3,H:front,"""Party 'conservatives'""",0.0,0.6666666666666666,0.5,0.029481790959835052
+5,3,H:back,"""Party 'conservatives'""",0.0,0.6666666666666666,0.5,0.05423106253147125
+5,3,H:split,"""Party 'conservatives'""",0.0,0.6666666666666666,0.25,0.03410228341817856
+5,3,H:even,"Party ""conservatives""",0.0,0.6666666666666666,0.25,0.06997840106487274
+6,0,H:front,ABC.,1.0,1.0,1.0,0.0529414601624012
+6,0,H:back,ABC.,1.0,1.0,1.0,0.045413706451654434
+6,0,H:split,ABC.,1.0,1.0,1.0,0.04090035706758499
+6,0,H:even,ABC.,1.0,1.0,1.0,0.03647244721651077
+6,1,H:front,17,1.0,1.0,1.0,0.08329525589942932
+6,1,H:back,a minimum of 17 regular season games.,0.0,0.2857142857142857,0.0,0.0803413987159729
+6,1,H:split,a minimum of 17 regular season games.,0.0,0.2857142857142857,0.0,0.03356862813234329
+6,1,H:even,17,1.0,1.0,1.0,0.07419715821743011
+6,2,H:front,1787.,1.0,1.0,1.0,0.14711928367614746
+6,2,H:back,The 2nd edition (1787),0.0,0.5,0.5,0.3118689954280853
+6,2,H:split,1787,1.0,1.0,1.0,0.20228251814842224
+6,2,H:even,1787,1.0,1.0,1.0,0.29257717728614807
+6,3,H:front,Descartes's Sceptical Idealism.,0.0,0.5,0.6666666865348816,0.02773384004831314
+6,3,H:back,Sceptical Idealist.,0.0,0.6666666666666666,1.0,0.005050525069236755
+6,3,H:split,Descartes's Sceptical Idealism.,0.0,0.5,0.6666666865348816,0.01618983969092369
+6,3,H:even,Sceptical Idealist.,0.0,0.6666666666666666,1.0,0.004781685303896666
+7,0,H:front,The University of Michigan.,1.0,1.0,0.6666666865348816,0.003675096668303013
+7,0,H:back,The University of Michigan.,1.0,1.0,0.6666666865348816,0.0016356505220755935
+7,0,H:split,The University of Michigan.,1.0,1.0,0.6666666865348816,0.0034727572929114103
+7,0,H:even,The University of Michigan.,1.0,1.0,0.6666666865348816,0.003014184068888426
+7,1,H:front,a center for left-wing politics.,1.0,1.0,0.800000011920929,0.015718912705779076
+7,1,H:back,a center for left-wing politics.,1.0,1.0,0.800000011920929,0.021648140624165535
+7,1,H:split,a center for left-wing politics.,1.0,1.0,0.800000011920929,0.03149781376123428
+7,1,H:even,a center for left-wing politics.,1.0,1.0,0.800000011920929,0.0219721682369709
+7,2,H:front,William of Ockham.,1.0,1.0,1.0,0.0009487764909863472
+7,2,H:back,William of Ockham.,1.0,1.0,1.0,0.0018771752947941422
+7,2,H:split,William of Ockham.,1.0,1.0,1.0,0.0004232078790664673
+7,2,H:even,William of Ockham.,1.0,1.0,1.0,0.00059269811026752
+7,3,H:front,Occam's razor.,1.0,1.0,1.0,0.015124915167689323
+7,3,H:back,Occam's razor.,1.0,1.0,1.0,0.03708420693874359
+7,3,H:split,Occam's razor.,1.0,1.0,1.0,0.016280891373753548
+7,3,H:even,Occam's razor.,1.0,1.0,1.0,0.07232353091239929
+8,0,H:front,Google does not provide detailed figures for YouTube's running costs.,0.0,0.18181818181818182,1.0,0.013869370333850384
+8,0,H:back,Google does not provide detailed figures for YouTube's running costs.,0.0,0.18181818181818182,1.0,0.1871986836194992
+8,0,H:split,Google.,1.0,1.0,1.0,0.0446409247815609
+8,0,H:even,Google does not provide detailed figures for YouTube's running costs.,0.0,0.18181818181818182,1.0,0.14260202646255493
+8,1,H:front,"In 2012, it was estimated that visitors to YouTube spent an average of 15 minutes a day on the site",0.0,0.21052631578947367,0.5,0.0830136388540268
+8,1,H:back,15 minutes a day.,0.0,0.8,1.0,0.08733975142240524
+8,1,H:split,15 minutes a day.,0.0,0.8,1.0,0.04305516183376312
+8,1,H:even,15 minutes a day.,0.0,0.8,1.0,0.05448504537343979
+8,2,H:front,Suebi.,1.0,1.0,1.0,0.005597339477390051
+8,2,H:back,Suebi.,1.0,1.0,1.0,0.02465742453932762
+8,2,H:split,Suebi.,1.0,1.0,1.0,0.0035260410513728857
+8,2,H:even,Suebi.,1.0,1.0,1.0,0.009716750122606754
+8,3,H:front,Mailoc,0.0,0.0,0.5,0.03197931498289108
+8,3,H:back,Mailoc,0.0,0.0,0.5,0.11656177043914795
+8,3,H:split,Mailoc,0.0,0.0,0.5,0.041804589331150055
+8,3,H:even,Mailoc,0.0,0.0,0.5,0.13633517920970917
+9,0,H:front,Stalin.,1.0,1.0,1.0,0.01381304394453764
+9,0,H:back,Stalin.,1.0,1.0,1.0,0.007118291221559048
+9,0,H:split,Stalin.,1.0,1.0,1.0,0.012055538594722748
+9,0,H:even,Stalin.,1.0,1.0,1.0,0.0036977268755435944
+9,1,H:front,the Cominform,1.0,1.0,0.5,0.07289998978376389
+9,1,H:back,The Cominform.,1.0,1.0,0.5,0.05797290429472923
+9,1,H:split,the Cominform,1.0,1.0,0.5,0.02526644617319107
+9,1,H:even,The Cominform.,1.0,1.0,0.5,0.137515589594841
+9,2,H:front,"The Marriott Starr Pass Resort & Spa is located in the wealthy enclave known as Starr Pass, which is in the western part",0.0,0.19047619047619047,0.6666666865348816,0.04034809768199921
+9,2,H:back,"The Marriott Starr Pass Resort & Spa is located in the wealthy enclave known as Starr Pass, which is in the western part",0.0,0.19047619047619047,0.6666666865348816,0.0614776611328125
+9,2,H:split,"The Marriott Starr Pass Resort & Spa is located in the wealthy enclave known as Starr Pass, which is in the western part",0.0,0.19047619047619047,0.6666666865348816,0.013287505134940147
+9,2,H:even,Western Tucson.,0.0,0.0,0.6666666865348816,0.10929572582244873
+9,3,H:front,Marriott Starr Pass Resort & Spa.,1.0,1.0,1.0,0.0006968613597564399
+9,3,H:back,Marriott Starr Pass Resort & Spa.,1.0,1.0,1.0,0.0036781649105250835
+9,3,H:split,Marriott Starr Pass Resort & Spa.,1.0,1.0,1.0,0.003211656119674444
+9,3,H:even,Marriott Starr Pass Resort & Spa,1.0,1.0,1.0,0.0037875170819461346
+10,0,H:front,"July 23, 1670 until July 1695.",1.0,1.0,1.0,0.0033412459306418896
+10,0,H:back,"July 23, 1670 until July 1695.",1.0,1.0,1.0,0.0035892517771571875
+10,0,H:split,"July 23, 1670 until July 1695.",1.0,1.0,1.0,0.003388654440641403
+10,0,H:even,"July 23, 1670 until July 1695.",1.0,1.0,1.0,0.0021196980960667133
+10,1,H:front,The smallpox epidemic of 1688.,0.0,0.4,0.5,0.11033068597316742
+10,1,H:back,the smallpox epidemic of 1688,0.0,0.4,0.5,0.1006515845656395
+10,1,H:split,the smallpox epidemic of 1688,0.0,0.4,0.5,0.13656042516231537
+10,1,H:even,the smallpox epidemic of 1688,0.0,0.4,0.5,0.09374932944774628
+10,2,H:front,"""alloy wheels""",0.0,0.5,0.6666666865348816,0.029701201245188713
+10,2,H:back,alloy wheels,0.0,0.5,0.6666666865348816,0.07829982787370682
+10,2,H:split,"""alloy wheels""",0.0,0.5,0.6666666865348816,0.013175292871892452
+10,2,H:even,"""alloy wheels""",0.0,0.5,0.6666666865348816,0.09800108522176743
+10,3,H:front,Steel,1.0,1.0,1.0,0.05907382816076279
+10,3,H:back,Steel,1.0,1.0,1.0,0.1359879970550537
+10,3,H:split,Steel.,1.0,1.0,1.0,0.5997782349586487
+10,3,H:even,Steel,1.0,1.0,1.0,0.18730662763118744
+11,0,H:front,Document 20 does not mention Richmond.,0.0,0.0,0.0,0.09017565846443176
+11,0,H:back,There is no information about Richmond in the documents.,0.0,0.0,0.0,0.3764869272708893
+11,0,H:split,"Document 20: There is no mention of Richmond in the document. However, it does mention that snow has been recorded",0.0,0.0,0.0,0.16609293222427368
+11,0,H:even,Document 20 does not mention Richmond.,0.0,0.0,0.0,0.08976154029369354
+11,1,H:front,"Document 20: dry periods lasting several weeks do occur, especially in autumn when long periods of pleasant, mild weather are",0.0,0.09523809523809523,0.5,0.1230483129620552
+11,1,H:back,"""autumn""",1.0,1.0,0.5,0.7931621670722961
+11,1,H:split,"Document 20: dry periods lasting several weeks do occur, especially in autumn when long periods of pleasant, mild weather are",0.0,0.09523809523809523,0.5,0.02512567676603794
+11,1,H:even,"""autumn""",1.0,1.0,0.5,0.528022825717926
+11,2,H:front,"Efforts have been made to protect Guam's coral reef habitats from pollution, eroded silt and overfishing,",0.0,0.3157894736842105,0.75,0.047025006264448166
+11,2,H:back,"pollution, eroded silt and overfishing, problems that have led to decreased fish populations.",0.0,0.0,0.75,0.03299339860677719
+11,2,H:split,"Efforts have been made to protect Guam's coral reef habitats from pollution, eroded silt and overfishing,",0.0,0.3157894736842105,0.75,0.05558878555893898
+11,2,H:even,"Efforts have been made to protect Guam's coral reef habitats from pollution, eroded silt and overfishing,",0.0,0.3157894736842105,0.75,0.1546487957239151
+11,3,H:front,"pollution, eroded silt and overfishing.",1.0,1.0,1.0,0.04912467673420906
+11,3,H:back,"pollution, eroded silt, and overfishing.",1.0,1.0,0.9090909361839294,0.021829655393958092
+11,3,H:split,"pollution, eroded silt, and overfishing.",1.0,1.0,0.9090909361839294,0.027544241398572922
+11,3,H:even,"pollution, eroded silt, and overfishing.",1.0,1.0,0.9090909361839294,0.04974181577563286
+12,0,H:front,In 1866.,0.0,0.6666666666666666,0.5,0.12787047028541565
+12,0,H:back,In 1866.,0.0,0.6666666666666666,0.5,0.1462491750717163
+12,0,H:split,In 1866.,0.0,0.6666666666666666,0.5,0.07999467104673386
+12,0,H:even,In 1866.,0.0,0.6666666666666666,0.5,0.14448188245296478
+12,1,H:front,To produce a constitution ratified by the people and the federal government.,0.0,0.0,0.75,0.03445021063089371
+12,1,H:back,Failed bid for statehood.,0.0,0.8571428571428571,0.75,0.07756553590297699
+12,1,H:split,To produce a constitution ratified by the people.,0.0,0.0,0.75,0.08738192915916443
+12,1,H:even,Failed bid for statehood.,0.0,0.8571428571428571,0.75,0.23006969690322876
+12,2,H:front,The significance of friendlies.,1.0,1.0,0.800000011920929,0.020983094349503517
+12,2,H:back,the significance of friendlies.,1.0,1.0,1.0,0.016218364238739014
+12,2,H:split,"friendly matches (or ""friendlies"")",0.0,0.2857142857142857,0.800000011920929,0.04149293899536133
+12,2,H:even,the significance of friendlies.,1.0,1.0,0.800000011920929,0.025618091225624084
+12,3,H:front,In the year 1888.,0.0,0.5,0.5,0.04901093617081642
+12,3,H:back,In the year 1888.,0.0,0.5,0.5,0.04692361131310463
+12,3,H:split,1888,1.0,1.0,1.0,0.06124875321984291
+12,3,H:even,In the year 1888.,0.0,0.5,0.5,0.03794720396399498
+13,0,H:front,"December 12, 2012",1.0,1.0,1.0,0.00147677690256387
+13,0,H:back,"December 12, 2012",1.0,1.0,1.0,0.0018580035539343953
+13,0,H:split,"December 12, 2012",1.0,1.0,1.0,0.0014121935237199068
+13,0,H:even,"December 12, 2012",1.0,1.0,1.0,0.005713870748877525
+13,1,H:front,Two years.,0.0,0.6666666666666666,0.0,0.05564860999584198
+13,1,H:back,two years,0.0,0.6666666666666666,1.0,0.1779651790857315
+13,1,H:split,Two years.,0.0,0.6666666666666666,0.0,0.04288362339138985
+13,1,H:even,Two years.,0.0,0.6666666666666666,0.0,0.06766590476036072
+13,2,H:front,as of 2005.,0.0,0.5,0.5,0.017191018909215927
+13,2,H:back,as of 2005,0.0,0.5,0.5,0.1100039854645729
+13,2,H:split,as of 2005.,0.0,0.5,0.5,0.012456432916224003
+13,2,H:even,as of 2005,0.0,0.5,0.5,0.07290413975715637
+13,3,H:front,specialist schools,1.0,1.0,1.0,0.10708145797252655
+13,3,H:back,specialist schools,1.0,1.0,1.0,0.03471789136528969
+13,3,H:split,specialist schools,1.0,1.0,1.0,0.03510667756199837
+13,3,H:even,specialist schools,1.0,1.0,1.0,0.06653162091970444
+14,0,H:front,"The Greek word ""ἰδεῖν"" (idein) is the source of the English term ""idein",0.0,0.18181818181818182,0.0,0.07276011258363724
+14,0,H:back,The Greek language.,0.0,0.6666666666666666,0.0,0.14888742566108704
+14,0,H:split,Greek.,1.0,1.0,1.0,0.14628708362579346
+14,0,H:even,The Greek word ἰδεῖν.,0.0,0.5,0.0,0.1954350471496582
+14,1,H:front,by 1743.,0.0,0.6666666666666666,0.5,0.06682676076889038
+14,1,H:back,1743,1.0,1.0,1.0,0.20364224910736084
+14,1,H:split,by 1743.,0.0,0.6666666666666666,1.0,0.0232353787869215
+14,1,H:even,1743.,1.0,1.0,1.0,0.09991899877786636
+14,2,H:front,Han-era medical physicians believed that the human body was subject to the same forces of nature that governed the greater universe.,0.0,0.2857142857142857,1.0,0.008308135904371738
+14,2,H:back,Han-era medical physicians believed that the human body was subject to the same forces of nature that governed the greater universe.,0.0,0.2857142857142857,1.0,0.0010687754256650805
+14,2,H:split,Han-era medical physicians believed that the human body was subject to the same forces of nature that governed the greater universe.,0.0,0.2857142857142857,1.0,0.0047082300297915936
+14,2,H:even,Han-era medical physicians believed that the human body was subject to the same forces of nature that governed the greater universe.,0.0,0.2857142857142857,1.0,0.002032672055065632
+14,3,H:front,Zhang Zhongjing prescribed regulated diets rich in certain foods that were thought to cure specific illnesses.,0.0,0.3157894736842105,0.75,0.08046586066484451
+14,3,H:back,regulated diets rich in certain foods that were thought to cure specific illnesses.,0.0,0.25,0.75,0.025817228481173515
+14,3,H:split,regulated diets rich in certain foods that were thought to cure specific illnesses.,0.0,0.25,0.75,0.024279898032546043
+14,3,H:even,Zhang Zhongjing prescribed regulated diets rich in certain foods that were thought to cure specific illnesses.,0.0,0.3157894736842105,0.75,0.02003646455705166
+15,0,H:front,a unicameral legislature with 120 seats.,1.0,1.0,1.0,0.006125687621533871
+15,0,H:back,a unicameral legislature with 120 seats.,1.0,1.0,1.0,0.011617371812462807
+15,0,H:split,a unicameral legislature with 120 seats.,1.0,1.0,1.0,0.0066961622796952724
+15,0,H:even,a unicameral legislature with 120 seats.,1.0,1.0,1.0,0.008464000187814236
+15,1,H:front,halakhic matters.,1.0,1.0,1.0,0.010114138945937157
+15,1,H:back,halakhic matters,1.0,1.0,1.0,0.020464004948735237
+15,1,H:split,halakhic matters.,1.0,1.0,1.0,0.008506200276315212
+15,1,H:even,halakhic matters,1.0,1.0,1.0,0.03815549984574318
+15,2,H:front,1865,1.0,1.0,1.0,0.002881591208279133
+15,2,H:back,1865,1.0,1.0,1.0,0.009019549936056137
+15,2,H:split,1865.,1.0,1.0,1.0,0.002187540754675865
+15,2,H:even,1865,1.0,1.0,1.0,0.006360316649079323
+15,3,H:front,compensation to slaveholders or reparations to freedmen.,0.0,0.25,1.0,0.1153704971075058
+15,3,H:back,compensation to slaveholders or reparations to freedmen.,0.0,0.25,1.0,0.08372153341770172
+15,3,H:split,without compensation to slaveholders or reparations to freedmen.,0.0,0.2222222222222222,0.5,0.13484007120132446
+15,3,H:even,compensation to slaveholders or reparations to freedmen.,0.0,0.25,1.0,0.12343116104602814
+16,0,H:front,In the 1990s.,0.0,0.6666666666666666,0.800000011920929,0.014080123975872993
+16,0,H:back,The efforts to identify the origins of Ashkenazi Jews through DNA analysis began in the 1990s.,0.0,0.14285714285714285,0.800000011920929,0.11014498770236969
+16,0,H:split,The efforts to identify the origins of Ashkenazi Jews through DNA analysis began in the 1990s.,0.0,0.14285714285714285,0.800000011920929,0.028833290562033653
+16,0,H:even,The efforts to identify the origins of Ashkenazi Jews through DNA analysis began in the 1990s.,0.0,0.14285714285714285,0.800000011920929,0.03790174797177315
+16,1,H:front,A mixture from an individual's entire ancestry.,1.0,1.0,0.875,0.03371482342481613
+16,1,H:back,A mixture from an individual's entire ancestry.,1.0,1.0,0.875,0.012775233015418053
+16,1,H:split,A mixture from an individual's entire ancestry.,1.0,1.0,0.875,0.003320752875879407
+16,1,H:even,A mixture from an individual's entire ancestry.,1.0,1.0,0.875,0.11771059036254883
+16,2,H:front,A higher price was paid for beer in the snug.,0.0,0.2222222222222222,0.0,0.0011797642800956964
+16,2,H:back,A higher price was paid for beer in the snug.,0.0,0.2222222222222222,0.0,0.0013673361390829086
+16,2,H:split,A higher price was paid for beer in the snug.,0.0,0.2222222222222222,0.0,0.0023609218187630177
+16,2,H:even,A higher price was paid for beer in the snug.,0.0,0.2222222222222222,0.0,0.0023585122544318438
+16,3,H:front,Frosted glass.,1.0,1.0,1.0,0.007598215714097023
+16,3,H:back,frosted glass,1.0,1.0,1.0,0.06078062579035759
+16,3,H:split,frosted glass,1.0,1.0,1.0,0.010570505633950233
+16,3,H:even,frosted glass,1.0,1.0,1.0,0.056064534932374954
+17,0,H:front,It can accelerate much more rapidly.,0.0,0.8,0.800000011920929,0.029008924961090088
+17,0,H:back,It can accelerate much more rapidly.,0.0,0.8,0.800000011920929,0.038093551993370056
+17,0,H:split,A coreless rotor can accelerate much more rapidly.,0.0,0.7272727272727273,0.800000011920929,0.024389557540416718
+17,0,H:even,It can accelerate much more rapidly.,0.0,0.8,0.800000011920929,0.03630273789167404
+17,1,H:front,Overheating might be an issue for coreless DC motor designs.,0.0,0.0,0.5,0.0933169424533844
+17,1,H:back,Overheating might be an issue for coreless DC motor designs.,0.0,0.0,0.5,0.050168219953775406
+17,1,H:split,Overheating might be an issue.,0.0,0.0,0.5,0.04112960025668144
+17,1,H:even,Overheating might be an issue.,0.0,0.0,0.5,0.06645205616950989
+17,2,H:front,Carnivore.,1.0,1.0,1.0,0.011808560229837894
+17,2,H:back,Carnivore.,1.0,1.0,1.0,0.005954686552286148
+17,2,H:split,Carnivore.,1.0,1.0,1.0,0.0033083267044276
+17,2,H:even,Carnivore.,1.0,1.0,1.0,0.006448051892220974
+17,3,H:front,DCS1000.,1.0,1.0,1.0,0.005047638434916735
+17,3,H:back,DCS1000.,1.0,1.0,1.0,0.01242164894938469
+17,3,H:split,DCS1000.,1.0,1.0,1.0,0.004897735547274351
+17,3,H:even,DCS1000.,1.0,1.0,1.0,0.009784736670553684
+18,0,H:front,"In Germany, groups such as Einstürzende Neubauten developed a unique style of industrial music.",0.0,0.14285714285714285,0.0,0.01621997356414795
+18,0,H:back,"In Germany, groups such as Einstürzende Neubauten developed a unique style of industrial music.",0.0,0.14285714285714285,0.0,0.03410809114575386
+18,0,H:split,"In Germany, groups such as Einstürzende Neubauten developed a unique style of industrial music.",0.0,0.14285714285714285,0.0,0.007643320597708225
+18,0,H:even,"In Germany, groups such as Einstürzende Neubauten developed a unique style of industrial music.",0.0,0.14285714285714285,0.0,0.03791116923093796
+18,1,H:front,"groups such as Einstürzende Neubauten developed a unique style of industrial music, utilizing avant-garde",0.0,0.14285714285714285,0.5,0.09579462558031082
+18,1,H:back,industrial music,0.0,0.6666666666666666,1.0,0.28873997926712036
+18,1,H:split,"Industrial music, utilizing avant-garde noise, homemade instruments and found objects.",0.0,0.18181818181818182,1.0,0.05899327993392944
+18,1,H:even,"""industrial music""",0.0,0.6666666666666666,0.5,0.18519942462444305
+18,2,H:front,"""Kirghiz.""",1.0,1.0,0.6666666865348816,0.048473846167325974
+18,2,H:back,"""Kirghiz.""",1.0,1.0,0.6666666865348816,0.0512615442276001
+18,2,H:split,"""Kirghiz.""",1.0,1.0,0.6666666865348816,0.03261585906147957
+18,2,H:even,"""Kirghiz.""",1.0,1.0,0.6666666865348816,0.07236237823963165
+18,3,H:front,"""some English.""",0.0,0.6666666666666666,0.0,0.07114359736442566
+18,3,H:back,"""understands and reads French and Italian ... [and] also speaks Kirghiz.""",0.0,0.0,0.0,0.07266966998577118
+18,3,H:split,"""understands and reads French and Italian ... [and] also speaks Kirghiz.""",0.0,0.0,0.0,0.04352102428674698
+18,3,H:even,"""some English""",0.0,0.6666666666666666,0.0,0.06549106538295746
+19,0,H:front,Cheshire,1.0,1.0,1.0,0.011890207417309284
+19,0,H:back,Cheshire,1.0,1.0,1.0,0.007802273612469435
+19,0,H:split,Cheshire,1.0,1.0,1.0,0.0031956869643181562
+19,0,H:even,Cheshire,1.0,1.0,1.0,0.0029637620318681
+19,1,H:front,The Q Inn.,1.0,1.0,0.6666666865348816,0.022847969084978104
+19,1,H:back,The Q Inn.,1.0,1.0,0.6666666865348816,0.013658173382282257
+19,1,H:split,The Q Inn.,1.0,1.0,0.6666666865348816,0.01666492596268654
+19,1,H:even,The Q Inn.,1.0,1.0,0.6666666865348816,0.015297098085284233
+19,2,H:front,Don Campbell.,1.0,1.0,1.0,0.004331499338150024
+19,2,H:back,Don Campbell,1.0,1.0,1.0,0.007563938852399588
+19,2,H:split,Don Campbell.,1.0,1.0,1.0,0.005026123020797968
+19,2,H:even,Don Campbell.,1.0,1.0,1.0,0.006257639266550541
+19,3,H:front,8 to 9 points.,1.0,1.0,1.0,0.006182259880006313
+19,3,H:back,8 to 9 points.,1.0,1.0,1.0,0.005066380836069584
+19,3,H:split,8 to 9 points.,1.0,1.0,1.0,0.005184740759432316
+19,3,H:even,8 to 9 points.,1.0,1.0,1.0,0.013576854951679707
+20,0,H:front,Draža Mihailović.,1.0,1.0,1.0,0.002409890294075012
+20,0,H:back,"Draža Mihailović was found guilty of collaboration, high treason and war crimes.",0.0,0.2857142857142857,1.0,0.001983259804546833
+20,0,H:split,Draža Mihailović,1.0,1.0,1.0,0.007670072838664055
+20,0,H:even,"Draža Mihailović was found guilty of collaboration, high treason and war crimes.",0.0,0.2857142857142857,1.0,0.0020692110992968082
+20,1,H:front,"The State Security Administration (Uprava državne bezbednosti/sigurnosti/varnosti, UDBA",0.0,0.6,1.0,0.009237225167453289
+20,1,H:back,"The State Security Administration (Uprava državne bezbednosti/sigurnosti/varnosti, UDBA",0.0,0.6,1.0,0.023998739197850227
+20,1,H:split,"The State Security Administration (Uprava državne bezbednosti/sigurnosti/varnosti, UDBA",0.0,0.6,1.0,0.007094088941812515
+20,1,H:even,"The State Security Administration (Uprava državne bezbednosti/sigurnosti/varnosti, UDBA",0.0,0.6,1.0,0.03267621621489525
+20,2,H:front,By Eastern Han times.,0.0,0.6666666666666666,0.5,0.009491894394159317
+20,2,H:back,By Eastern Han times.,0.0,0.6666666666666666,0.5,0.009267979301512241
+20,2,H:split,By Eastern Han times.,0.0,0.6666666666666666,0.5,0.027900338172912598
+20,2,H:even,By Eastern Han times.,0.0,0.6666666666666666,0.5,0.012806233949959278
+20,3,H:front,nationalized the salt and iron industries.,1.0,1.0,1.0,0.010926115326583385
+20,3,H:back,nationalized the salt and iron industries,1.0,1.0,1.0,0.01127432007342577
+20,3,H:split,nationalized the salt and iron industries.,1.0,1.0,1.0,0.003553285263478756
+20,3,H:even,nationalized the salt and iron industries in 117 BC.,0.0,0.7692307692307693,1.0,0.006865615025162697
+21,0,H:front,because the intervening DNA can be looped out to bring the gene and its regulatory region into proximity.,1.0,1.0,1.0,0.004399370402097702
+21,0,H:back,looped out to bring the gene and its regulatory region into proximity.,0.0,0.8148148148148148,0.9473684430122375,0.015066680498421192
+21,0,H:split,because the intervening DNA can be looped out to bring the gene and its regulatory region into proximity.,1.0,1.0,1.0,0.004439299926161766
+21,0,H:even,looped out to bring the gene and its regulatory region into proximity.,0.0,0.8148148148148148,0.9473684430122375,0.015167213045060635
+21,1,H:front,"""Regulatory regions of a gene such as enhancers do not necessarily have to be close to the coding sequence on the",0.0,0.10526315789473684,0.5,0.2647155225276947
+21,1,H:back,Regulatory regions of a gene such as enhancers do not necessarily have to be close to the coding sequence on the linear,0.0,0.1,0.5,0.20549653470516205
+21,1,H:split,"""Regulatory regions of a gene such as enhancers do not necessarily have to be close to the coding sequence on the",0.0,0.10526315789473684,0.5,0.11660085618495941
+21,1,H:even,"""Regulatory regions of a gene such as enhancers do not necessarily have to be close to the coding sequence on the",0.0,0.10526315789473684,0.5,0.13198229670524597
+21,2,H:front,"A vast continent in the far south of the globe to ""balance"" the northern lands of Europe, Asia and North Africa",0.0,0.0,0.6666666865348816,0.056752145290374756
+21,2,H:back,"A vast continent in the far south of the globe to ""balance"" the northern lands of Europe, Asia and North Africa",0.0,0.0,0.6666666865348816,0.06043500825762749
+21,2,H:split,"A fabled ""Antarctica"", a vast continent in the far south of the globe to ""balance"" the northern",0.0,0.15384615384615385,0.6666666865348816,0.046860575675964355
+21,2,H:even,"A fabled ""Antarctica"".",0.0,0.6666666666666666,0.6666666865348816,0.05138147994875908
+21,3,H:front,Until the 19th century.,0.0,0.8,0.6666666865348816,0.05826755613088608
+21,3,H:back,"""However, belief in the existence of a Terra Australis—a vast continent in the far south of the globe to """,0.0,0.0,0.6666666865348816,0.23380683362483978
+21,3,H:split,Until the 19th century.,0.0,0.8,0.6666666865348816,0.09104802459478378
+21,3,H:even,"""However, belief in the existence of a Terra Australis—a vast continent in the far south of the globe to """,0.0,0.0,0.6666666865348816,0.23814088106155396
+22,0,H:front,The Cretan seer Epimenides.,0.0,0.5,0.6666666865348816,0.016912247985601425
+22,0,H:back,The Cretan seer Epimenides.,0.0,0.5,0.6666666865348816,0.01666424050927162
+22,0,H:split,The Cretan seer Epimenides.,0.0,0.5,0.6666666865348816,0.007411403115838766
+22,0,H:even,The Cretan seer Epimenides.,0.0,0.5,0.6666666865348816,0.022389469668269157
+22,1,H:front,Plutarch.,1.0,1.0,1.0,0.0012087782379239798
+22,1,H:back,Plutarch.,1.0,1.0,1.0,0.0006948557565920055
+22,1,H:split,Plutarch.,1.0,1.0,1.0,0.0006116140866652131
+22,1,H:even,Plutarch.,1.0,1.0,1.0,0.0007955176988616586
+22,2,H:front,Josip Broz Tito.,0.0,0.5,0.5,0.021644465625286102
+22,2,H:back,Josip Broz Tito.,0.0,0.5,0.5,0.05022328346967697
+22,2,H:split,Josip Broz Tito.,0.0,0.5,0.5,0.01306072250008583
+22,2,H:even,Josip Broz Tito.,0.0,0.5,0.5,0.030964696779847145
+22,3,H:front,In 1961.,0.0,0.6666666666666666,0.5,0.04396969825029373
+22,3,H:back,1961,1.0,1.0,1.0,0.015415568836033344
+22,3,H:split,In 1961.,0.0,0.6666666666666666,0.5,0.04859358072280884
+22,3,H:even,1961,1.0,1.0,1.0,0.010729465633630753
+23,0,H:front,"""Chenchule' and inafa'maolek.""",1.0,1.0,0.9090909361839294,0.006080771330744028
+23,0,H:back,"""Chenchule' and inafa'maolek.""",1.0,1.0,0.9090909361839294,0.03327338770031929
+23,0,H:split,"""Chenchule' and inafa'maolek.""",1.0,1.0,0.9090909361839294,0.012157060205936432
+23,0,H:even,chenchule' and inafa'maolek.,1.0,1.0,0.9090909361839294,0.015971003100275993
+23,1,H:front,"""Inafa'maolek, or interdependence, is the key, or central value, in Chamorro culture ...",0.0,0.0,0.875,0.025856491178274155
+23,1,H:back,"""In a Chamorro sense, the land and its produce belong to everyone. Inafa'maolek, or inter",0.0,0.7,0.875,0.01700139231979847
+23,1,H:split,"""In a Chamorro sense, the land and its produce belong to everyone. Inafa'maolek, or inter",0.0,0.7,0.875,0.017718259245157242
+23,1,H:even,"""In a Chamorro sense, the land and its produce belong to everyone. Inafa'maolek, or inter",0.0,0.7,0.875,0.025282952934503555
+23,2,H:front,"About 60 percent of the state is prairie, part of the northern Great Plains.",0.0,0.4,1.0,0.0003157227474730462
+23,2,H:back,"About 60 percent of the state is prairie, part of the northern Great Plains.",0.0,0.4,1.0,0.020230481401085854
+23,2,H:split,About 60 percent of the state is prairie.,0.0,0.6,1.0,0.0011244900524616241
+23,2,H:even,"About 60 percent of the state is prairie, part of the northern Great Plains.",0.0,0.4,1.0,0.00654219277203083
+23,3,H:front,The western half of the state.,1.0,1.0,0.800000011920929,0.04288921877741814
+23,3,H:back,"""most of Montana's 100 or more named mountain ranges are concentrated in the western half of the state""",0.0,0.4,0.800000011920929,0.11261045187711716
+23,3,H:split,western half of the state,1.0,1.0,1.0,0.028081297874450684
+23,3,H:even,western half of the state,1.0,1.0,1.0,0.11173877865076065
+24,0,H:front,Mycenaean Greek.,1.0,1.0,1.0,0.0018852429930120707
+24,0,H:back,Mycenaean Greek.,1.0,1.0,1.0,0.0024366460274904966
+24,0,H:split,Mycenaean Greek.,1.0,1.0,1.0,0.0014652055688202381
+24,0,H:even,Mycenaean Greek.,1.0,1.0,1.0,0.0007056875037960708
+24,1,H:front,/pʰ tʰ kʰ/,1.0,1.0,1.0,0.007813814096152782
+24,1,H:back,/pʰ tʰ kʰ/,1.0,1.0,1.0,0.027729203924536705
+24,1,H:split,/pʰ tʰ kʰ/,1.0,1.0,1.0,0.023688077926635742
+24,1,H:even,/pʰ tʰ kʰ/,1.0,1.0,1.0,0.03350915387272835
+24,2,H:front,"an easy-to-use, low-cost computer for the average consumer.",0.0,0.5,0.8333333730697632,0.002563662827014923
+24,2,H:back,"an easy-to-use, low-cost computer",0.0,0.8,0.8333333730697632,0.013757973909378052
+24,2,H:split,"an easy-to-use, low-cost computer.",0.0,0.8,0.8333333730697632,0.00572208222001791
+24,2,H:even,"an easy-to-use, low-cost computer",0.0,0.8,0.8333333730697632,0.007573550101369619
+24,3,H:front,Apple employee.,1.0,1.0,0.6666666865348816,0.0025899820029735565
+24,3,H:back,Apple employee.,1.0,1.0,0.6666666865348816,0.02052600309252739
+24,3,H:split,Apple employee.,1.0,1.0,0.6666666865348816,0.004832698032259941
+24,3,H:even,Apple employee.,1.0,1.0,0.6666666865348816,0.016139371320605278
+25,0,H:front,IMERC (Marine Energy),1.0,1.0,1.0,0.005058923736214638
+25,0,H:back,IMERC (Marine Energy),1.0,1.0,1.0,0.004591756500303745
+25,0,H:split,IMERC (Marine Energy),1.0,1.0,1.0,0.010546809062361717
+25,0,H:even,IMERC (Marine Energy),1.0,1.0,1.0,0.0038085065316408873
+25,1,H:front,57,1.0,1.0,1.0,0.014816041104495525
+25,1,H:back,57,1.0,1.0,1.0,0.01873321644961834
+25,1,H:split,57,1.0,1.0,1.0,0.025719791650772095
+25,1,H:even,57,1.0,1.0,1.0,0.01501556858420372
+25,2,H:front,Document 10: nationally crime decreased by 4% in 2009.,0.0,0.2,0.5,0.047446876764297485
+25,2,H:back,4%,1.0,1.0,1.0,0.1260436475276947
+25,2,H:split,4%,1.0,1.0,1.0,0.0686212107539177
+25,2,H:even,4%,1.0,1.0,1.0,0.14250092208385468
+25,3,H:front,St. John's.,1.0,1.0,1.0,0.012594621628522873
+25,3,H:back,St. John's.,1.0,1.0,1.0,0.01006227731704712
+25,3,H:split,St. John's.,1.0,1.0,1.0,0.08566375821828842
+25,3,H:even,St. John's.,1.0,1.0,1.0,0.010712571442127228
+26,0,H:front,Pre-sectarian Buddhism.,0.0,0.6666666666666666,1.0,0.005085427314043045
+26,0,H:back,Pre-sectarian Buddhism.,0.0,0.6666666666666666,1.0,0.002015764359384775
+26,0,H:split,Pre-sectarian Buddhism.,0.0,0.6666666666666666,1.0,0.002173013286665082
+26,0,H:even,Pre-sectarian Buddhism.,0.0,0.6666666666666666,1.0,0.001797045930288732
+26,1,H:front,The Noble Eightfold Path.,0.0,0.8,0.75,0.016422130167484283
+26,1,H:back,The Noble Eightfold Path.,0.0,0.8,0.75,0.04479238763451576
+26,1,H:split,The Noble Eightfold Path.,0.0,0.8,0.75,0.0038376159500330687
+26,1,H:even,The Noble Eightfold Path.,0.0,0.8,0.75,0.048354316502809525
+26,2,H:front,1945,1.0,1.0,1.0,0.00247756764292717
+26,2,H:back,1945,1.0,1.0,1.0,0.007054756861180067
+26,2,H:split,1945,1.0,1.0,1.0,0.009753528982400894
+26,2,H:even,As early as 1945.,0.0,0.4,0.5,0.0905519500374794
+26,3,H:front,Stalin.,1.0,1.0,1.0,0.0004428613174241036
+26,3,H:back,Stalin.,1.0,1.0,1.0,0.008426661603152752
+26,3,H:split,Stalin.,1.0,1.0,1.0,0.00032216982799582183
+26,3,H:even,Stalin.,1.0,1.0,1.0,0.004243556875735521
+27,0,H:front,"Only the content creator can decide where their content is published or duplicated, so the Archive would have to delete pages from its",0.0,0.0,0.5,0.4157589077949524
+27,0,H:back,"Only the content creator can decide where their content is published or duplicated, so the Archive would have to delete pages from its",0.0,0.0,1.0,0.10149311274290085
+27,0,H:split,Copyright laws.,1.0,1.0,0.5,0.03446014225482941
+27,0,H:even,"In Europe, the Wayback Machine could be interpreted as violating copyright laws.",0.0,0.3076923076923077,0.5,0.2164926528930664
+27,1,H:front,delete pages from its system upon request of the creator.,0.0,0.7142857142857143,1.0,0.01670755445957184
+27,1,H:back,delete pages from its system upon request of the creator.,0.0,0.7142857142857143,1.0,0.01793719083070755
+27,1,H:split,delete pages from its system upon request of the creator.,0.0,0.7142857142857143,1.0,0.01967070810496807
+27,1,H:even,delete pages from its system upon request of the creator.,0.0,0.7142857142857143,1.0,0.022328516468405724
+27,2,H:front,Sun Quan (182–252 AD),0.0,0.6666666666666666,1.0,0.06771287322044373
+27,2,H:back,Sun Quan (182–252 AD),0.0,0.6666666666666666,1.0,0.1723846197128296
+27,2,H:split,Sun Quan (182–252 AD),0.0,0.6666666666666666,1.0,0.0918184444308281
+27,2,H:even,Sun Quan (182–252 AD),0.0,0.6666666666666666,1.0,0.10819122195243835
+27,3,H:front,Cao Cao.,0.0,0.6666666666666666,1.0,0.006934504956007004
+27,3,H:back,Cao Cao.,0.0,0.6666666666666666,1.0,0.005505812354385853
+27,3,H:split,Cao Cao.,0.0,0.6666666666666666,1.0,0.005077152047306299
+27,3,H:even,Cao Cao,0.0,0.6666666666666666,1.0,0.007198262494057417
+28,0,H:front,42nd,1.0,1.0,1.0,0.017636673524975777
+28,0,H:back,42nd largest in the nation.,0.0,0.4,1.0,0.06542359292507172
+28,0,H:split,42nd,1.0,1.0,1.0,0.026300840079784393
+28,0,H:even,42nd,1.0,1.0,1.0,0.05736907199025154
+28,1,H:front,The eight-county Oklahoma City Metropolitan Statistical Area.,0.0,0.5,0.75,0.0286432933062315
+28,1,H:back,The Oklahoma City Metropolitan Statistical Area.,0.0,0.5714285714285714,0.75,0.015640752390027046
+28,1,H:split,The 42nd largest in the nation as of 2012.,0.0,0.0,0.75,0.02456718496978283
+28,1,H:even,Oklahoma City is the principal city of the eight-county Oklahoma City Metropolitan Statistical Area in Central Oklahoma and is the,0.0,0.21052631578947367,1.0,0.029891202226281166
+28,2,H:front,Yuan Shikai.,1.0,1.0,1.0,0.002911071991547942
+28,2,H:back,Yuan Shikai.,1.0,1.0,1.0,0.002737967763096094
+28,2,H:split,Yuan Shikai.,1.0,1.0,1.0,0.0005328325205482543
+28,2,H:even,Yuan Shikai.,1.0,1.0,1.0,0.002632162068039179
+28,3,H:front,January 1912.,1.0,1.0,1.0,0.007912893779575825
+28,3,H:back,January 1912,1.0,1.0,1.0,0.01998501643538475
+28,3,H:split,January 1912.,1.0,1.0,1.0,0.008866006508469582
+28,3,H:even,January 1912.,1.0,1.0,1.0,0.011042657308280468
+29,0,H:front,Continuous and discontinuous gas exchange.,0.0,0.5714285714285714,0.5,0.1308988332748413
+29,0,H:back,"""Gas exchange patterns in insects can range from continuous and diffusive ventilation, to discontinuous gas exchange.""",0.0,0.2222222222222222,0.5,0.05395914614200592
+29,0,H:split,"""Continuous and discontinuous gas exchange.""",0.0,0.5714285714285714,0.5,0.03683488443493843
+29,0,H:even,Continuous and discontinuous gas exchange.,0.0,0.5714285714285714,0.5,0.06596312671899796
+29,1,H:front,"In discontinuous gas exchange, small amounts of carbon dioxide are released when the insect is at rest.",0.0,0.3157894736842105,0.75,0.1734713912010193
+29,1,H:back,discontinuous gas exchange,1.0,1.0,1.0,0.08364380896091461
+29,1,H:split,Discontinuous gas exchange.,1.0,1.0,0.75,0.04734640195965767
+29,1,H:even,Discontinuous gas exchange.,1.0,1.0,0.75,0.05518897622823715
+29,2,H:front,Each of the three schools at the University of Kansas Medical Center offers graduate study programs.,0.0,0.4,0.8333333730697632,0.05498887598514557
+29,2,H:back,Each of the three schools has its own programs of graduate study.,0.0,0.7058823529411765,0.8333333730697632,0.06513240933418274
+29,2,H:split,Each of the three schools at the University of Kansas Medical Center offers graduate study programs.,0.0,0.4,0.8333333730697632,0.018602024763822556
+29,2,H:even,Each of the three schools at the University of Kansas Medical Center offers graduate study programs.,0.0,0.4,0.8333333730697632,0.05034976452589035
+29,3,H:front,Wichita campus.,0.0,0.6666666666666666,1.0,0.0281406007707119
+29,3,H:back,Wichita campus.,0.0,0.6666666666666666,1.0,0.009696071967482567
+29,3,H:split,Wichita campus.,0.0,0.6666666666666666,1.0,0.0070357914082705975
+29,3,H:even,Wichita campus.,0.0,0.6666666666666666,1.0,0.07765795290470123
+30,0,H:front,live caterpillars on which the young feed when hatched.,0.0,0.2222222222222222,0.75,0.01800553686916828
+30,0,H:back,live caterpillars on which the young feed when hatched,0.0,0.2222222222222222,0.75,0.04735974222421646
+30,0,H:split,live caterpillars,0.0,0.6666666666666666,0.75,0.010245293378829956
+30,0,H:even,live caterpillars,0.0,0.6666666666666666,0.75,0.026090029627084732
+30,1,H:front,The male solitary wasp is smaller than the female.,0.0,0.25,0.5,0.15388129651546478
+30,1,H:back,The male solitary wasp is smaller than the female solitary wasp.,0.0,0.2,0.5,0.16752420365810394
+30,1,H:split,The male solitary wasp is smaller than the female solitary wasp.,0.0,0.2,0.5,0.09945235401391983
+30,1,H:even,The male solitary wasp is smaller than the female.,0.0,0.25,0.5,0.17840345203876495
+30,2,H:front,427 Special Operations Aviation Squadron (SOAS),0.0,0.2857142857142857,1.0,0.009898659773170948
+30,2,H:back,427 Special Operations Aviation Squadron (SOAS),0.0,0.2857142857142857,1.0,0.04450161010026932
+30,2,H:split,427 Special Operations Aviation Squadron (SOAS),0.0,0.2857142857142857,1.0,0.028967030346393585
+30,2,H:even,427 Special Operations Aviation Squadron (SOAS),0.0,0.2857142857142857,1.0,0.045355089008808136
+30,3,H:front,generating special operations forces (SOF) elements to support CJOC.,0.0,0.6153846153846154,1.0,0.04433688148856163
+30,3,H:back,generating special operations forces (SOF) elements to support CJOC.,0.0,0.6153846153846154,1.0,0.03522835299372673
+30,3,H:split,generating special operations forces (SOF) elements to support CJOC.,0.0,0.6153846153846154,1.0,0.02825036086142063
+30,3,H:even,"Joint Task Force 2 (JTF2), the Canadian Joint Incident Response Unit (CJIRU) based at",0.0,0.0,1.0,0.06305716931819916
+31,0,H:front,"""binding to transcription factors which then cause the DNA to loop so that the regulatory sequence (and bound transcription factor) become",0.0,0.3333333333333333,0.800000011920929,0.018772685900330544
+31,0,H:back,"""binding to transcription factors which then cause the DNA to loop so that the regulatory sequence (and bound transcription factor) become",0.0,0.3333333333333333,0.800000011920929,0.06459978967905045
+31,0,H:split,"""binding to transcription factors which then cause the DNA to loop so that the regulatory sequence (and bound transcription factor) become",0.0,0.3333333333333333,0.800000011920929,0.01945139653980732
+31,0,H:even,"""binding to transcription factors which then cause the DNA to loop so that the regulatory sequence (and bound transcription factor) become",0.0,0.3333333333333333,0.800000011920929,0.07025669515132904
+31,1,H:front,silencers bind repressor proteins.,1.0,1.0,1.0,0.01086989976465702
+31,1,H:back,silencers bind repressor proteins.,1.0,1.0,1.0,0.013080148957669735
+31,1,H:split,silencers bind repressor proteins.,1.0,1.0,1.0,0.004757908172905445
+31,1,H:even,silencers bind repressor proteins,1.0,1.0,1.0,0.010608854703605175
+31,2,H:front,29 June,1.0,1.0,1.0,0.21996186673641205
+31,2,H:back,June 29,0.0,1.0,0.5,0.2650209367275238
+31,2,H:split,29 June,1.0,1.0,1.0,0.16192059218883514
+31,2,H:even,29 June,1.0,1.0,1.0,0.1998865157365799
+31,3,H:front,June 22.,0.0,1.0,0.5,0.051266733556985855
+31,3,H:back,June 22.,0.0,1.0,0.5,0.07763470709323883
+31,3,H:split,June 22.,0.0,1.0,0.5,0.05126058682799339
+31,3,H:even,June 22,0.0,1.0,0.5,0.09287653118371964
+32,0,H:front,reconstructed as having aspirated stops.,0.0,0.5714285714285714,0.6000000238418579,0.06097927689552307
+32,0,H:back,reconstructed as having aspirated stops.,0.0,0.5714285714285714,0.6000000238418579,0.12458019703626633
+32,0,H:split,reconstructed as having aspirated stops.,0.0,0.5714285714285714,0.6000000238418579,0.09735488891601562
+32,0,H:even,reconstructed as having aspirated stops.,0.0,0.5714285714285714,0.6000000238418579,0.16711537539958954
+32,1,H:front,Classical Attic dialect of Ancient Greek.,0.0,0.5,1.0,0.01167727168649435
+32,1,H:back,Classical Attic dialect of Ancient Greek.,0.0,0.5,1.0,0.09318893402814865
+32,1,H:split,Classical Attic dialect of Ancient Greek.,0.0,0.5,1.0,0.033638592809438705
+32,1,H:even,Classical Attic dialect of Ancient Greek.,0.0,0.5,1.0,0.0250462144613266
+32,2,H:front,the lands of the former eastern Roman Empire,1.0,1.0,1.0,0.003930555656552315
+32,2,H:back,the lands of the former eastern Roman Empire,1.0,1.0,0.875,0.0232834592461586
+32,2,H:split,the lands of the former eastern Roman Empire,1.0,1.0,1.0,0.0038197007961571217
+32,2,H:even,The lands of the former eastern Roman Empire.,1.0,1.0,0.875,0.0475015789270401
+32,3,H:front,"overwhelmed by the Ottoman military, in May, 1453.",0.0,0.18181818181818182,0.875,0.01044421549886465
+32,3,H:back,"overwhelmed by the Ottoman military, in May, 1453.",0.0,0.18181818181818182,0.875,0.048842571675777435
+32,3,H:split,"overwhelmed by the Ottoman military, in May, 1453.",0.0,0.18181818181818182,0.875,0.014391941018402576
+32,3,H:even,"overwhelmed by the Ottoman military, in May, 1453.",0.0,0.18181818181818182,0.875,0.05110299959778786
+33,0,H:front,29,1.0,1.0,1.0,0.032139599323272705
+33,0,H:back,29,1.0,1.0,1.0,0.06802543252706528
+33,0,H:split,29,1.0,1.0,1.0,0.035828910768032074
+33,0,H:even,29,1.0,1.0,1.0,0.04163787513971329
+33,1,H:front,"Document 16: In World War II, the United States, during the Gilbert and Marshall Islands campaign, invaded and occupied",0.0,0.09523809523809523,0.875,0.12084253132343292
+33,1,H:back,Australia,0.0,0.0,0.875,0.19944027066230774
+33,1,H:split,Australia.,0.0,0.0,0.875,0.07598841190338135
+33,1,H:even,Australia,0.0,0.0,0.875,0.08690091967582703
+33,2,H:front,"St. Mary's Cathedral, often referred to as the North Cathedral.",0.0,0.5,0.75,0.0006563538918271661
+33,2,H:back,"St. Mary's Cathedral, often referred to as the North Cathedral.",0.0,0.5,0.75,0.003486447036266327
+33,2,H:split,"St. Mary's Cathedral, often referred to as the North Cathedral.",0.0,0.5,0.75,0.0016285155434161425
+33,2,H:even,"St. Mary's Cathedral, often referred to as the North Cathedral.",0.0,0.5,0.75,0.0031321984715759754
+33,3,H:front,The only notable remnant of the Medieval era is the Red Abbey.,0.0,0.8,0.875,0.005828642752021551
+33,3,H:back,The only notable remnant of the Medieval era is the Red Abbey.,0.0,0.8,0.875,0.015945564955472946
+33,3,H:split,The only notable remnant of the Medieval era is the Red Abbey.,0.0,0.8,0.875,0.008605336770415306
+33,3,H:even,The only notable remnant of the Medieval era in Cork.,0.0,0.8571428571428571,0.875,0.010236543603241444
+34,0,H:front,"Epistemologically, idealism manifests as a skepticism about the possibility of knowing any mind-independent thing.",0.0,0.15384615384615385,0.5,0.1257711946964264
+34,0,H:back,"Epistemologically, idealism manifests as a skepticism about the possibility of knowing any mind-independent thing.",0.0,0.15384615384615385,0.5,0.016165565699338913
+34,0,H:split,"Epistemologically, idealism manifests as a skepticism about the possibility of knowing any mind-independent thing.",0.0,0.15384615384615385,0.5,0.04325047880411148
+34,0,H:even,"Epistemologically, idealism manifests as a skepticism about the possibility of knowing any mind-independent thing.",0.0,0.15384615384615385,0.5,0.051930539309978485
+34,1,H:front,human ideas—especially beliefs and values—shape society.,0.0,0.4444444444444444,0.5,0.2599443197250366
+34,1,H:back,human ideas—especially beliefs and values—shape society.,0.0,0.4444444444444444,0.75,0.04598332569003105
+34,1,H:split,human ideas—especially beliefs and values—shape society.,0.0,0.4444444444444444,0.5,0.22462517023086548
+34,1,H:even,human ideas—especially beliefs and values—shape society.,0.0,0.4444444444444444,0.5,0.07959860563278198
+34,2,H:front,"If the engine runs too fast, the governor will reduce the current being applied to the motor, causing the return spring to",0.0,0.5217391304347826,0.875,0.1451946645975113
+34,2,H:back,"The governor would reduce the current being applied to the motor, causing the return spring to pull back and close the throttle.",0.0,0.5217391304347826,0.875,0.14902783930301666
+34,2,H:split,"If the engine runs too fast, the governor will reduce the current being applied to the motor, causing the return spring to",0.0,0.5217391304347826,0.875,0.07336721569299698
+34,2,H:even,"The governor will reduce the current being applied to the motor, causing the return spring to pull back and close the throttle.",0.0,0.5217391304347826,0.875,0.2552599608898163
+34,3,H:front,"In this usage, the motor works against a return spring to move the throttle in accordance with the output of the governor.",0.0,0.21052631578947367,0.5,0.03982921689748764
+34,3,H:back,an electronic governor is connected to the throttle of an internal combustion engine.,0.0,0.0,0.5,0.17367860674858093
+34,3,H:split,"In this case, I will read documents 14, 18, and 26, then answer the question.",0.0,0.0,0.5,0.05300961807370186
+34,3,H:even,an electronic governor,0.0,0.0,0.5,0.13278824090957642
+35,0,H:front,20 mg/day,1.0,1.0,1.0,0.05511167645454407
+35,0,H:back,20 mg/day.,1.0,1.0,1.0,0.06437394767999649
+35,0,H:split,20 mg/day,1.0,1.0,1.0,0.031610481441020966
+35,0,H:even,20 mg/day,1.0,1.0,1.0,0.07246192544698715
+35,1,H:front,zinc oxide,1.0,1.0,1.0,0.005297524388879538
+35,1,H:back,zinc oxide.,1.0,1.0,1.0,0.0038561681285500526
+35,1,H:split,zinc oxide,1.0,1.0,1.0,0.0016016294248402119
+35,1,H:even,zinc oxide,1.0,1.0,1.0,0.0042087845504283905
+35,2,H:front,The United Nations.,1.0,1.0,1.0,0.0009852999355643988
+35,2,H:back,The United Nations.,1.0,1.0,1.0,0.0008310284465551376
+35,2,H:split,The United Nations.,1.0,1.0,1.0,0.00047642592107877135
+35,2,H:even,The United Nations.,1.0,1.0,1.0,0.0030914011877030134
+35,3,H:front,The Near East.,1.0,1.0,0.6666666865348816,0.001771695213392377
+35,3,H:back,The Near East.,1.0,1.0,0.6666666865348816,0.009762037545442581
+35,3,H:split,The Near East.,1.0,1.0,0.6666666865348816,0.001320925890468061
+35,3,H:even,The Near East.,1.0,1.0,0.6666666865348816,0.012418286874890327
+36,0,H:front,"October 31, 1916.",1.0,1.0,1.0,0.00030319226789288223
+36,0,H:back,"October 31, 1916.",1.0,1.0,1.0,0.0010646661976352334
+36,0,H:split,"October 31, 1916.",1.0,1.0,1.0,0.0008415365591645241
+36,0,H:even,"October 31, 1916.",1.0,1.0,1.0,0.0007145227282308042
+36,1,H:front,"about 50,000 people worldwide were associated with the movement",0.0,0.5454545454545454,1.0,0.001733133103698492
+36,1,H:back,"about 50,000 people worldwide were associated with Russell's movement by 1910.",0.0,0.42857142857142855,1.0,0.0200607068836689
+36,1,H:split,"about 50,000 people worldwide were associated with Russell's movement by 1910.",0.0,0.42857142857142855,1.0,0.0022950165439397097
+36,1,H:even,"about 50,000 people worldwide were associated with Russell's movement by 1910.",0.0,0.42857142857142855,1.0,0.0037750140763819218
+36,2,H:front,The first carrier-launched airstrike was the Tondern Raid in July 1918.,0.0,0.7142857142857143,0.9000000357627869,0.002669466659426689
+36,2,H:back,The first carrier-launched airstrike was the Tondern Raid in July 1918.,0.0,0.7142857142857143,0.9000000357627869,0.02303977496922016
+36,2,H:split,The first carrier-launched airstrike was the Tondern Raid in July 1918.,0.0,0.7142857142857143,0.9000000357627869,0.005201827269047499
+36,2,H:even,The first carrier-launched airstrike was the Tondern Raid in July 1918.,0.0,0.7142857142857143,0.9000000357627869,0.012483611702919006
+36,3,H:front,1903,1.0,1.0,1.0,0.01587137207388878
+36,3,H:back,1903,1.0,1.0,1.0,0.021939583122730255
+36,3,H:split,1903,1.0,1.0,1.0,0.029743079096078873
+36,3,H:even,1903,1.0,1.0,1.0,0.01654844358563423
+37,0,H:front,locally elected elders,1.0,1.0,1.0,0.014483760111033916
+37,0,H:back,locally elected elders,1.0,1.0,1.0,0.04812740534543991
+37,0,H:split,locally elected elders,1.0,1.0,1.0,0.01869841292500496
+37,0,H:even,locally elected elders,1.0,1.0,1.0,0.04613996669650078
+37,1,H:front,"Isaiah 43:10: ""Ye are my witnesses, saith Jehovah, and my servant whom I have",0.0,0.25,1.0,0.016085390001535416
+37,1,H:back,"Isaiah 43:10: ""Ye are my witnesses, saith Jehovah, and my servant whom I have",0.0,0.25,1.0,0.012939831241965294
+37,1,H:split,"Isaiah 43:10: ""Ye are my witnesses, saith Jehovah, and my servant whom I have",0.0,0.25,0.8571429252624512,0.0034710157196968794
+37,1,H:even,"Ye are my witnesses, saith Jehovah, and my servant whom I have chosen (Isaiah 43:10",0.0,0.23529411764705882,0.8571429252624512,0.020484397187829018
+37,2,H:front,Remington Park.,1.0,1.0,1.0,0.0034904214553534985
+37,2,H:back,Remington Park.,1.0,1.0,1.0,0.013846268877387047
+37,2,H:split,Remington Park.,1.0,1.0,1.0,0.004915567580610514
+37,2,H:even,Remington Park.,1.0,1.0,1.0,0.0035440935753285885
+37,3,H:front,Frontier City theme park.,0.0,0.6666666666666666,1.0,0.001399270724505186
+37,3,H:back,Frontier City theme park.,0.0,0.6666666666666666,1.0,0.0028086144011467695
+37,3,H:split,Frontier City theme park.,0.0,0.6666666666666666,1.0,0.0012730107409879565
+37,3,H:even,Frontier City theme park.,0.0,0.6666666666666666,1.0,0.0024398367386311293
+38,0,H:front,colleges.,1.0,1.0,1.0,0.13713738322257996
+38,0,H:back,colleges,1.0,1.0,1.0,0.020230192691087723
+38,0,H:split,colleges.,1.0,1.0,1.0,0.010063759982585907
+38,0,H:even,colleges.,1.0,1.0,1.0,0.014414265751838684
+38,1,H:front,September–June.,1.0,1.0,1.0,0.02504495531320572
+38,1,H:back,September–June.,1.0,1.0,1.0,0.09815356135368347
+38,1,H:split,September–June.,1.0,1.0,1.0,0.012325169518589973
+38,1,H:even,September–June.,1.0,1.0,1.0,0.05019121989607811
+38,2,H:front,The Glounthaune to Midleton line was reopened in July 2009.,0.0,0.5,0.8571429252624512,0.008643216453492641
+38,2,H:back,Glounthaune to Midleton line was reopened in 2009.,0.0,0.5454545454545454,1.0,0.007320725359022617
+38,2,H:split,Glounthaune to Midleton line was reopened in 2009.,0.0,0.5454545454545454,0.8571429252624512,0.004771796986460686
+38,2,H:even,The Glounthaune to Midleton line was reopened in July 2009.,0.0,0.5,0.8571429252624512,0.00729018310084939
+38,3,H:front,"Carrigtwohill and Midleton (with future stations planned for Kilbarry, Monard, Carrigtwo",0.0,0.42857142857142855,1.0,0.019387658685445786
+38,3,H:back,"Carrigtwohill and Midleton (with future stations planned for Kilbarry, Monard, Carrigtwo",0.0,0.42857142857142855,1.0,0.01496692094951868
+38,3,H:split,"Carrigtwohill and Midleton (with future stations planned for Kilbarry, Monard, Carrigtwo",0.0,0.42857142857142855,1.0,0.01494976319372654
+38,3,H:even,"Carrigtwohill and Midleton (with future stations planned for Kilbarry, Monard, Carrigtwo",0.0,0.42857142857142855,1.0,0.016643403097987175
+39,0,H:front,Around 47.5% of Israeli Jews are people of Ashkenazi descent.,0.0,0.18181818181818182,0.75,0.015408864244818687
+39,0,H:back,Around 47.5% of Israeli Jews are people of Ashkenazi descent.,0.0,0.18181818181818182,1.0,0.09100142866373062
+39,0,H:split,around 47.5%,0.0,0.6666666666666666,1.0,0.03998156636953354
+39,0,H:even,Around 47.5% of Israeli Jews are people of Ashkenazi descent.,0.0,0.18181818181818182,0.75,0.12015093863010406
+39,1,H:front,mainly east European Ashkenazim.,0.0,0.8571428571428571,0.8333333730697632,0.053476061671972275
+39,1,H:back,east European Ashkenazim.,1.0,1.0,1.0,0.009577559307217598
+39,1,H:split,mainly east European Ashkenazim.,0.0,0.8571428571428571,1.0,0.005845859181135893
+39,1,H:even,east European Ashkenazim.,1.0,1.0,1.0,0.008441842161118984
+39,2,H:front,"It lies mostly between latitudes 36° and 41° N, and longitudes 67° and 75",0.0,0.5263157894736842,0.9318181872367859,0.003449535695835948
+39,2,H:back,"It lies mostly between latitudes 36° and 41° N, and longitudes 67° and 75",0.0,0.5263157894736842,0.9318181872367859,0.007537118624895811
+39,2,H:split,"It lies mostly between latitudes 36° and 41° N, and longitudes 67° and 75",0.0,0.5263157894736842,0.9318181872367859,0.002991102635860443
+39,2,H:even,"It is located mostly between latitudes 36° and 41° N, and longitudes 67° and",0.0,0.5789473684210527,0.9318181872367859,0.005467824637889862
+39,3,H:front,The Pamir range.,1.0,1.0,0.75,0.03605230152606964
+39,3,H:back,The Pamir range.,1.0,1.0,0.75,0.052908755838871
+39,3,H:split,Pamir range.,1.0,1.0,0.75,0.0037187309935688972
+39,3,H:even,The Pamir range.,1.0,1.0,0.75,0.01951572857797146
+40,0,H:front,19th century.,0.0,0.6666666666666666,1.0,0.026476694270968437
+40,0,H:back,19th century.,0.0,0.6666666666666666,1.0,0.03403546288609505
+40,0,H:split,19th century.,0.0,0.6666666666666666,1.0,0.004405476618558168
+40,0,H:even,19th century.,0.0,0.6666666666666666,1.0,0.0741458609700203
+40,1,H:front,"They saw the period as a mirror of the period in which they were living, and many contended that it represented a",0.0,0.10526315789473684,0.0,0.08640903234481812
+40,1,H:back,"They saw the period of focus as a mirror of the period in which they are living, and many 19th century",0.0,0.10526315789473684,0.0,0.1283232867717743
+40,1,H:split,They contended that the Hellenistic period represented a cultural decline from the brilliance of classical Greece.,0.0,0.0,0.0,0.08889207243919373
+40,1,H:even,"They saw the period as a mirror of the period in which they were living, and many contended that it represented a",0.0,0.10526315789473684,0.0,0.22511987388134003
+40,2,H:front,Terry Emmert.,0.0,0.0,0.5,0.32950589060783386
+40,2,H:back,Terry Emmert.,0.0,0.0,0.5,0.38583678007125854
+40,2,H:split,Terry Emmert.,0.0,0.0,0.5,0.0514766126871109
+40,2,H:even,Terry Emmert.,0.0,0.0,0.5,0.19375008344650269
+40,3,H:front,Scott Butera,1.0,1.0,1.0,0.05363991856575012
+40,3,H:back,Scott Butera,1.0,1.0,1.0,0.09558724611997604
+40,3,H:split,Scott Butera,1.0,1.0,1.0,0.08122895658016205
+40,3,H:even,Scott Butera,1.0,1.0,1.0,0.230671688914299
+41,0,H:front,the land of the Galicians,1.0,1.0,1.0,0.02805456891655922
+41,0,H:back,the land of the Galicians,1.0,1.0,1.0,0.10544034093618393
+41,0,H:split,"In any case, Galicia, being per se a derivation of the ethnic name Kallaikói, would mean '",0.0,0.11764705882352941,1.0,0.02205546759068966
+41,0,H:even,the land of the Galicians,1.0,1.0,1.0,0.11049111187458038
+41,1,H:front,Isidore of Seville.,0.0,0.5,1.0,0.0003711562603712082
+41,1,H:back,Isidore of Seville.,0.0,0.5,1.0,0.00044380349572747946
+41,1,H:split,Isidore of Seville.,0.0,0.5,1.0,0.000505272182635963
+41,1,H:even,Isidore of Seville.,0.0,0.5,1.0,0.0009175949962809682
+41,2,H:front,trade and towns.,0.0,0.5,1.0,0.07306007295846939
+41,2,H:back,trade and towns.,0.0,0.5,1.0,0.03559037297964096
+41,2,H:split,trade and towns.,0.0,0.5,1.0,0.03880614414811134
+41,2,H:even,trade and towns.,0.0,0.5,1.0,0.05225434526801109
+41,3,H:front,England.,0.0,0.0,0.0,0.055236198008060455
+41,3,H:back,France,1.0,1.0,1.0,0.11546152085065842
+41,3,H:split,France.,1.0,1.0,1.0,0.04854521155357361
+41,3,H:even,France,1.0,1.0,1.0,0.06975306570529938
+42,0,H:front,1878.,1.0,1.0,1.0,0.009336788207292557
+42,0,H:back,1878,1.0,1.0,1.0,0.02118743397295475
+42,0,H:split,1878.,1.0,1.0,1.0,0.014084567315876484
+42,0,H:even,1878,1.0,1.0,1.0,0.005817432422190905
+42,1,H:front,NewAlliance Bank,1.0,1.0,1.0,0.04512955620884895
+42,1,H:back,NewAlliance Bank,1.0,1.0,1.0,0.008368893526494503
+42,1,H:split,NewAlliance Bank,1.0,1.0,1.0,0.011174818500876427
+42,1,H:even,NewAlliance Bank,1.0,1.0,1.0,0.021196531131863594
+42,2,H:front,"Between 150,000 and 200,000 people marched in Lviv, demanding the legalization of the Ukrainian Greek Catholic",0.0,0.0,0.6666666865348816,0.020955704152584076
+42,2,H:back,"Between 150,000 and 200,000 people marched in Lviv, demanding the legalization of the Ukrainian Greek Catholic",0.0,0.0,0.6666666865348816,0.003998211584985256
+42,2,H:split,"Between 150,000 and 200,000 people marched in Lviv, demanding the legalization of the Ukrainian Greek Catholic",0.0,0.0,0.6666666865348816,0.020110515877604485
+42,2,H:even,"Between 150,000 and 200,000 people marched in Lviv, demanding the legalization of the Ukrainian Greek Catholic",0.0,0.0,0.6666666865348816,0.017392072826623917
+42,3,H:front,Kiev.,1.0,1.0,1.0,0.0430075079202652
+42,3,H:back,Kiev.,1.0,1.0,1.0,0.11443548649549484
+42,3,H:split,Kiev.,1.0,1.0,1.0,0.044505514204502106
+42,3,H:even,Kiev.,1.0,1.0,1.0,0.09723566472530365
+43,0,H:front,"""The Greeks, though impure, must be honored since they were trained in sciences and therein, excelled others.....""",0.0,0.0,0.800000011920929,0.06438680738210678
+43,0,H:back,"The ""Brihat-Samhita"" of the mathematician Varahamihira says: ""The Greeks",0.0,0.2857142857142857,0.800000011920929,0.13538913428783417
+43,0,H:split,"""The Greeks, though impure, must be honored since they were trained in sciences and therein, excelled others.....""",0.0,0.0,0.800000011920929,0.0005277828895486891
+43,0,H:even,"The ""Brihat-Samhita"" of the mathematician Varahamihira says: ""The Greeks",0.0,0.2857142857142857,0.800000011920929,0.010522878728806973
+43,1,H:front,The Mahabharata.,1.0,1.0,1.0,0.016917794942855835
+43,1,H:back,The Mahabharata.,1.0,1.0,1.0,0.030518407002091408
+43,1,H:split,The Mahabharata.,1.0,1.0,1.0,0.0069297621957957745
+43,1,H:even,The Mahabharata.,1.0,1.0,1.0,0.022331492975354195
+43,2,H:front,Poland and Lithuania (including present-day Belarus and Ukraine).,1.0,1.0,0.9166666865348816,0.022775178775191307
+43,2,H:back,Poland and Lithuania (including present-day Belarus and Ukraine).,1.0,1.0,0.9166666865348816,0.016446862369775772
+43,2,H:split,Poland and Lithuania (including present-day Belarus and Ukraine).,1.0,1.0,0.9166666865348816,0.011315373703837395
+43,2,H:even,"""out of the German lands into Poland and Lithuania (including present-day Belarus and Ukraine).""",0.0,0.7619047619047619,0.8333333730697632,0.026061400771141052
+43,3,H:front,"a cultural reorientation; under the influence of the Haskalah and the struggle for emancipation, as well the intellectual",0.0,0.26666666666666666,1.0,0.10347524285316467
+43,3,H:back,"a cultural reorientation; under the influence of the Haskalah and the struggle for emancipation, as well the intellectual",0.0,0.26666666666666666,1.0,0.26086223125457764
+43,3,H:split,"a cultural reorientation; under the influence of the Haskalah and the struggle for emancipation, as well the intellectual",0.0,0.26666666666666666,1.0,0.08187825232744217
+43,3,H:even,"A cultural reorientation; under the influence of the Haskalah and the struggle for emancipation, as well the intellectual",0.0,0.26666666666666666,0.75,0.28124910593032837
+44,0,H:front,2013,1.0,1.0,1.0,0.08424828946590424
+44,0,H:back,2013,1.0,1.0,1.0,0.12615269422531128
+44,0,H:split,2013,1.0,1.0,1.0,0.1131393164396286
+44,0,H:even,2013,1.0,1.0,1.0,0.16944622993469238
+44,1,H:front,On Christmas morning in 2008.,0.0,0.3333333333333333,0.0,0.3862203359603882
+44,1,H:back,Christmas morning.,0.0,0.6666666666666666,1.0,0.17259162664413452
+44,1,H:split,Christmas morning.,0.0,0.6666666666666666,1.0,0.09775834530591965
+44,1,H:even,Christmas morning.,0.0,0.6666666666666666,1.0,0.08623554557561874
+44,2,H:front,"Even the wealthy were persuaded to live in these in town, especially if provided with a square of garden in front of the",0.0,0.2608695652173913,0.75,0.09685670584440231
+44,2,H:back,"""Even the wealthy were persuaded to live in these in town, especially if provided with a square of garden in front of",0.0,0.2608695652173913,0.75,0.02419940009713173
+44,2,H:split,"""Even the wealthy were persuaded to live in these in town, especially if provided with a square of garden in front of",0.0,0.2608695652173913,0.75,0.03239325433969498
+44,2,H:even,"Even the wealthy were persuaded to live in these in town, especially if provided with a square of garden in front of the",0.0,0.2608695652173913,0.75,0.03888480365276337
+44,3,H:front,"""large parts of the core of cities such as London, Edinburgh, Dublin and Bristol.""",0.0,0.5555555555555556,0.7142857313156128,0.0415913462638855
+44,3,H:back,"""large parts of the core of cities such as London, Edinburgh, Dublin and Bristol.""",0.0,0.5555555555555556,0.7142857313156128,0.09001746773719788
+44,3,H:split,"""Where they have not been demolished, large numbers of Georgian buildings have survived two centuries or more, and they still form",0.0,0.07692307692307693,0.7142857313156128,0.04886147752404213
+44,3,H:even,"""Where they have not been demolished, large numbers of Georgian buildings have survived two centuries or more, and they still form",0.0,0.07692307692307693,0.7142857313156128,0.08298913389444351
+45,0,H:front,Guatemala,1.0,1.0,1.0,0.003888577688485384
+45,0,H:back,Guatemala,1.0,1.0,1.0,0.0032958609517663717
+45,0,H:split,Guatemala,1.0,1.0,1.0,0.0010043774964287877
+45,0,H:even,Guatemala,1.0,1.0,1.0,0.0060890414752066135
+45,1,H:front,Alfredo Stroessner's Paraguay.,1.0,1.0,1.0,0.016151105985045433
+45,1,H:back,Alfredo Stroessner's Paraguay.,1.0,1.0,1.0,0.015960928052663803
+45,1,H:split,Alfredo Stroessner's Paraguay.,1.0,1.0,1.0,0.008961698971688747
+45,1,H:even,Alfredo Stroessner's Paraguay.,1.0,1.0,1.0,0.02208685874938965
+45,2,H:front,"Document 3: ...each tradition, however, does have its own core concepts...",0.0,0.16666666666666666,0.5,0.2937280833721161
+45,2,H:back,core concepts,0.0,0.6666666666666666,0.5,0.09148470312356949
+45,2,H:split,core concepts,0.0,0.6666666666666666,0.5,0.06773781031370163
+45,2,H:even,core concepts,0.0,0.6666666666666666,0.5,0.416229248046875
+45,3,H:front,"According to one Buddhist ecumenical organization, [web 23] several concepts common to both major Buddhist branches.",0.0,0.3157894736842105,0.8571429252624512,0.015886757522821426
+45,3,H:back,"According to one Buddhist ecumenical organization, [web 23] several concepts common to both major Buddhist branches.",0.0,0.3157894736842105,0.8571429252624512,0.018131688237190247
+45,3,H:split,According to one Buddhist ecumenical organization.,0.0,0.6666666666666666,0.8571429252624512,0.01184720080345869
+45,3,H:even,"According to one Buddhist ecumenical organization, [web 23] several concepts common to both major Buddhist branches.",0.0,0.3157894736842105,0.8571429252624512,0.017561297863721848
+46,0,H:front,Yegor Ligachev and Nikolai Ryzhkov.,1.0,1.0,0.9285714626312256,0.00798715092241764
+46,0,H:back,Yegor Ligachev and Nikolai Ryzhkov.,1.0,1.0,0.9285714626312256,0.008257034234702587
+46,0,H:split,Yegor Ligachev and Nikolai Ryzhkov.,1.0,1.0,0.9285714626312256,0.004594868049025536
+46,0,H:even,Yegor Ligachev and Nikolai Ryzhkov.,1.0,1.0,0.9285714626312256,0.015309232287108898
+46,1,H:front,The Politburo.,1.0,1.0,0.6666666865348816,0.03554653376340866
+46,1,H:back,The Politburo.,1.0,1.0,0.6666666865348816,0.044868193566799164
+46,1,H:split,The Politburo.,1.0,1.0,0.6666666865348816,0.024465633556246758
+46,1,H:even,The Politburo.,1.0,1.0,0.6666666865348816,0.037809841334819794
+46,2,H:front,"A ""country pub"" by tradition is a rural public house.",0.0,0.4,0.5,0.07355675846338272
+46,2,H:back,"A ""country pub"" by tradition is a rural public house.",0.0,0.4,0.5,0.0773061215877533
+46,2,H:split,"A ""country pub"".",1.0,1.0,0.5,0.04434240981936455
+46,2,H:even,"A ""country pub"" by tradition is a rural public house.",0.0,0.4,0.5,0.06183692067861557
+46,3,H:front,serving travellers as coaching inns.,1.0,1.0,1.0,0.06406410783529282
+46,3,H:back,serving travellers as coaching inns.,1.0,1.0,1.0,0.04101661965250969
+46,3,H:split,serving travellers as coaching inns.,1.0,1.0,1.0,0.06934450566768646
+46,3,H:even,serving travellers as coaching inns.,1.0,1.0,1.0,0.05273938551545143
+47,0,H:front,North Africa and Spain.,1.0,1.0,1.0,0.0035519625525921583
+47,0,H:back,North Africa and Spain.,1.0,1.0,1.0,0.007387915626168251
+47,0,H:split,North Africa and Spain.,1.0,1.0,1.0,0.00658085523173213
+47,0,H:even,North Africa and Spain.,1.0,1.0,1.0,0.003672413295134902
+47,1,H:front,Bihari script.,0.0,0.6666666666666666,1.0,0.000917802273761481
+47,1,H:back,Bihari script.,0.0,0.6666666666666666,1.0,0.010755758732557297
+47,1,H:split,Bihari script.,0.0,0.6666666666666666,1.0,0.003768001217395067
+47,1,H:even,Bihari script.,0.0,0.6666666666666666,1.0,0.0026759658940136433
+47,2,H:front,The Ptolemaic Tessarakonteres was the largest ship constructed in Antiquity.,0.0,0.4,0.9000000357627869,0.0007345842896029353
+47,2,H:back,The Ptolemaic Tessarakonteres was the largest ship constructed in Antiquity.,0.0,0.4,0.9000000357627869,0.0030261208303272724
+47,2,H:split,The Ptolemaic Tessarakonteres was the largest ship constructed in Antiquity.,0.0,0.4,0.9000000357627869,0.0005483303684741259
+47,2,H:even,The Ptolemaic Tessarakonteres was the largest ship constructed in Antiquity.,0.0,0.4,0.9000000357627869,0.0005650027887895703
+47,3,H:front,160 tons.,0.0,0.5,0.5,0.004025462083518505
+47,3,H:back,160 tons.,0.0,0.5,0.5,0.030575184151530266
+47,3,H:split,160 tons.,0.0,0.5,0.5,0.006457284092903137
+47,3,H:even,160 tons.,0.0,0.5,0.5,0.012856543064117432
+48,0,H:front,no consensus has been reached on a definition of the comics medium.,0.0,0.18181818181818182,0.5,0.035462234169244766
+48,0,H:back,no consensus has been reached on a definition of the comics medium.,0.0,0.18181818181818182,0.5,0.0778091624379158
+48,0,H:split,no consensus has been reached,0.0,0.3333333333333333,0.5,0.06450309604406357
+48,0,H:even,no consensus has been reached,0.0,0.3333333333333333,0.5,0.08696474134922028
+48,1,H:front,theorists,1.0,1.0,0.6666666865348816,0.01949464902281761
+48,1,H:back,theorists,1.0,1.0,0.6666666865348816,0.017791487276554108
+48,1,H:split,Theorists.,1.0,1.0,1.0,0.016032235696911812
+48,1,H:even,Theorists,1.0,1.0,1.0,0.014992095530033112
+48,2,H:front,"""Backsteingotik""",1.0,1.0,1.0,0.0057291737757623196
+48,2,H:back,"""Backsteingotik""",1.0,1.0,1.0,0.025215400382876396
+48,2,H:split,"""Backsteingotik""",1.0,1.0,1.0,0.004977189004421234
+48,2,H:even,"""Backsteingotik""",1.0,1.0,1.0,0.01730871945619583
+48,3,H:front,Brick Gothic.,0.0,0.5714285714285714,0.8461538553237915,0.03079007938504219
+48,3,H:back,Brick Gothic.,0.0,0.5714285714285714,0.8461538553237915,0.01580064371228218
+48,3,H:split,Brick Gothic.,0.0,0.5714285714285714,0.8461538553237915,0.009868050925433636
+48,3,H:even,Brick Gothic,0.0,0.5714285714285714,0.8461538553237915,0.027281584218144417
+49,0,H:front,eleven,1.0,1.0,1.0,0.026727156713604927
+49,0,H:back,eleven,1.0,1.0,1.0,0.08495764434337616
+49,0,H:split,eleven,1.0,1.0,1.0,0.037544842809438705
+49,0,H:even,eleven,1.0,1.0,1.0,0.05698294937610626
+49,1,H:front,"The commander of 1 Canadian Air Division and Canadian NORAD Region, based in Winnipeg.",0.0,0.14285714285714285,0.6666666865348816,0.4226011037826538
+49,1,H:back,Winnipeg.,1.0,1.0,1.0,0.41044411063194275
+49,1,H:split,"The commander of 1 Canadian Air Division and Canadian NORAD Region, based in Winnipeg.",0.0,0.14285714285714285,0.6666666865348816,0.13155537843704224
+49,1,H:even,Winnipeg.,1.0,1.0,1.0,0.613577127456665
+49,2,H:front,Torturous mutilation.,0.0,0.6666666666666666,0.6666666865348816,0.06910539418458939
+49,2,H:back,Torturous mutilation.,0.0,0.6666666666666666,0.6666666865348816,0.0902242660522461
+49,2,H:split,Torturous mutilation.,0.0,0.6666666666666666,0.6666666865348816,0.0935623049736023
+49,2,H:even,Torturous mutilation.,0.0,0.6666666666666666,0.6666666865348816,0.0843578577041626
+49,3,H:front,"periods of forced hard labor for convicts, and the penalty of death by beheading.",0.0,0.0,0.8571429252624512,0.01934436336159706
+49,3,H:back,"periods of forced hard labor for convicts, and the penalty of death by beheading.",0.0,0.0,0.8571429252624512,0.03919234499335289
+49,3,H:split,"periods of forced hard labor for convicts, and the penalty of death by beheading.",0.0,0.0,0.8571429252624512,0.008199049159884453
+49,3,H:even,"periods of forced hard labor for convicts, and the penalty of death by beheading.",0.0,0.0,0.8571429252624512,0.010898766107857227
+50,0,H:front,Hazards to aircraft.,1.0,1.0,1.0,0.0008673118427395821
+50,0,H:back,Hazards to aircraft.,1.0,1.0,1.0,0.003503759391605854
+50,0,H:split,Hazards to aircraft.,1.0,1.0,1.0,0.0037726140581071377
+50,0,H:even,Hazards to aircraft.,1.0,1.0,1.0,0.002782723866403103
+50,1,H:front,ice and snow clearing equipment,1.0,1.0,1.0,0.00580598833039403
+50,1,H:back,ice and snow clearing equipment,1.0,1.0,1.0,0.011908105574548244
+50,1,H:split,ice and snow clearing equipment,1.0,1.0,1.0,0.01235742773860693
+50,1,H:even,ice and snow clearing equipment,1.0,1.0,1.0,0.005137526895850897
+50,2,H:front,Near St. Sophia’s Cathedral.,1.0,1.0,0.8333333730697632,0.015367886051535606
+50,2,H:back,St. Sophia’s Cathedral.,0.0,0.8571428571428571,0.8333333730697632,0.014242920093238354
+50,2,H:split,Near St. Sophia’s Cathedral.,1.0,1.0,0.8333333730697632,0.017802391201257706
+50,2,H:even,St. Sophia’s Cathedral.,0.0,0.8571428571428571,0.8333333730697632,0.015168221667408943
+50,3,H:front,Newly elected Russian Orthodox Church Patriarch Aleksei and Metropolitan Filaret celebrated liturgy at the shrine.,0.0,0.7272727272727273,0.9166666865348816,0.03349507600069046
+50,3,H:back,Newly elected Russian Orthodox Church Patriarch Aleksei and Metropolitan Filaret celebrated liturgy at the shrine.,0.0,0.7272727272727273,0.9166666865348816,0.03573625162243843
+50,3,H:split,Newly elected Russian Orthodox Church Patriarch Aleksei and Metropolitan Filaret celebrated liturgy at the shrine.,0.0,0.7272727272727273,0.9166666865348816,0.041888829320669174
+50,3,H:even,Newly elected Russian Orthodox Church Patriarch Aleksei and Metropolitan Filaret celebrated liturgy at the shrine.,0.0,0.7272727272727273,0.9166666865348816,0.13687044382095337
+51,0,H:front,Sparking generates RFI.,0.0,0.5,0.5,0.08926848322153091
+51,0,H:back,Sparking generates RFI.,0.0,0.5,0.5,0.15464718639850616
+51,0,H:split,Sparking generates RFI.,0.0,0.5,0.5,0.05946652963757515
+51,0,H:even,Sparking generates RFI.,0.0,0.5,0.5,0.20015299320220947
+51,1,H:front,"sparking limits the maximum speed of the machine, as too-rapid sparking will overheat, erode, or even",0.0,0.25,0.5,0.43663927912712097
+51,1,H:back,sparking limits the maximum speed of the machine.,0.0,0.5,0.5,0.22799548506736755
+51,1,H:split,"sparking limits the maximum speed of the machine, as too-rapid sparking will overheat, erode, or even",0.0,0.25,0.5,0.5284239649772644
+51,1,H:even,"sparking limits the maximum speed of the machine, as too-rapid sparking will overheat, erode, or even",0.0,0.25,0.5,0.3506074547767639
+51,2,H:front,Document 1: The German–Spanish Treaty of 1899.,0.0,0.8,0.8888888955116272,0.021923569962382317
+51,2,H:back,Document 1: The German–Spanish Treaty of 1899.,0.0,0.8,0.8888888955116272,0.018498817458748817
+51,2,H:split,German–Spanish Treaty of 1899,1.0,1.0,0.8888888955116272,0.01608114130795002
+51,2,H:even,Document 1: The German–Spanish Treaty of 1899.,0.0,0.8,0.8888888955116272,0.01202357280999422
+51,3,H:front,The Jaluit Gesellschaft.,1.0,1.0,0.800000011920929,0.01423355657607317
+51,3,H:back,"A German trading company, the Jaluit Gesellschaft.",0.0,0.5714285714285714,0.800000011920929,0.010488394647836685
+51,3,H:split,"The Jaluit Gesellschaft, a German trading company.",0.0,0.5714285714285714,0.800000011920929,0.022053683176636696
+51,3,H:even,"The Jaluit Gesellschaft, a German trading company.",0.0,0.5714285714285714,0.800000011920929,0.01115559134632349
+52,0,H:front,The Dharma offers a refuge by providing guidelines for the alleviation of suffering and the attainment of Nirvana.,0.0,0.13333333333333333,0.5,0.025019966065883636
+52,0,H:back,The Dharma.,1.0,1.0,0.5,0.039975255727767944
+52,0,H:split,The Dharma offers a refuge by providing guidelines for the alleviation of suffering and the attainment of Nirvana.,0.0,0.13333333333333333,0.5,0.018548352643847466
+52,0,H:even,The Dharma.,1.0,1.0,0.5,0.07365800440311432
+52,1,H:front,The Sangha is considered to provide a refuge by preserving the authentic teachings of the Buddha and providing further examples that the truth,0.0,0.10526315789473684,0.6666666865348816,0.008217044174671173
+52,1,H:back,The Sangha is considered to provide a refuge by preserving the authentic teachings of the Buddha and providing further examples that the truth,0.0,0.10526315789473684,0.6666666865348816,0.006446666084229946
+52,1,H:split,The Sangha is considered to provide a refuge by preserving the authentic teachings of the Buddha and providing further examples that the truth,0.0,0.10526315789473684,0.6666666865348816,0.0007098597707226872
+52,1,H:even,The Sangha is considered to provide a refuge by preserving the authentic teachings of the Buddha and providing further examples that the truth,0.0,0.10526315789473684,0.6666666865348816,0.010904080234467983
+52,2,H:front,Nonreplicating microorganisms within the wound.,1.0,1.0,0.8888888955116272,0.004445708356797695
+52,2,H:back,nonreplicating microorganisms within the wound.,1.0,1.0,0.8888888955116272,0.007829450070858002
+52,2,H:split,nonreplicating microorganisms within the wound.,1.0,1.0,1.0,0.003557162592187524
+52,2,H:even,Wound colonization refers to nonreplicating microorganisms within the wound.,0.0,0.6666666666666666,0.8888888955116272,0.007207247894257307
+52,3,H:front,extrinsic organisms,1.0,1.0,1.0,0.07259462028741837
+52,3,H:back,extrinsic organisms,1.0,1.0,1.0,0.43241044878959656
+52,3,H:split,extrinsic organisms,1.0,1.0,1.0,0.14828401803970337
+52,3,H:even,extrinsic organisms,1.0,1.0,1.0,0.16508236527442932
+53,0,H:front,Latin America and Central Europe.,0.0,0.5714285714285714,1.0,0.13822102546691895
+53,0,H:back,Latin America and Central Europe.,0.0,0.5714285714285714,1.0,0.1829686462879181
+53,0,H:split,Latin America and Central Europe.,0.0,0.5714285714285714,1.0,0.12262608855962753
+53,0,H:even,Latin America.,1.0,1.0,1.0,0.20812685787677765
+53,1,H:front,galegos,1.0,1.0,1.0,0.00912416260689497
+53,1,H:back,galegos,1.0,1.0,1.0,0.016133561730384827
+53,1,H:split,galegos,1.0,1.0,1.0,0.029489513486623764
+53,1,H:even,galegos,1.0,1.0,1.0,0.024258647114038467
+53,2,H:front,1959,1.0,1.0,1.0,0.021939070895314217
+53,2,H:back,1959,1.0,1.0,1.0,0.08894044160842896
+53,2,H:split,1959,1.0,1.0,1.0,0.010373189114034176
+53,2,H:even,1959,1.0,1.0,1.0,0.11972137540578842
+53,3,H:front,David Hubel and Torsten Wiesel.,1.0,1.0,1.0,0.0038948524743318558
+53,3,H:back,David Hubel and Torsten Wiesel.,1.0,1.0,1.0,0.003827163716778159
+53,3,H:split,David Hubel and Torsten Wiesel.,1.0,1.0,1.0,0.0029833202715963125
+53,3,H:even,David Hubel and Torsten Wiesel.,1.0,1.0,1.0,0.003357167588546872
+54,0,H:front,Located along Broadway (west of Wilmot Road).,0.0,0.9230769230769231,0.800000011920929,0.01931079290807247
+54,0,H:back,Park Place is located along Broadway (west of Wilmot Road) in east Tucson.,0.0,0.631578947368421,0.800000011920929,0.03294457867741585
+54,0,H:split,Located along Broadway (west of Wilmot Road).,0.0,0.9230769230769231,0.800000011920929,0.03596246987581253
+54,0,H:even,Park Place is located along Broadway (west of Wilmot Road) in East Tucson.,0.0,0.631578947368421,0.800000011920929,0.03677741438150406
+54,1,H:front,East of Swan Road.,0.0,0.6666666666666666,0.6666666865348816,0.043606340885162354
+54,1,H:back,East of Swan Road.,0.0,0.6666666666666666,0.6666666865348816,0.034523628652095795
+54,1,H:split,East of Swan Road.,0.0,0.6666666666666666,0.6666666865348816,0.01977519690990448
+54,1,H:even,East of Swan Road.,0.0,0.6666666666666666,0.6666666865348816,0.016591902822256088
+54,2,H:front,They gave him sovereignty over the island and allowed him to retain the title of Emperor.,0.0,0.13333333333333333,0.5,0.10800895094871521
+54,2,H:back,Emperor.,1.0,1.0,1.0,0.13054637610912323
+54,2,H:split,They gave him sovereignty over the island and allowed him to retain the title of Emperor.,0.0,0.13333333333333333,0.5,0.12958212196826935
+54,2,H:even,They gave him sovereignty over the island and allowed him to retain the title of Emperor.,0.0,0.13333333333333333,0.5,0.10249823331832886
+54,3,H:front,Elba.,1.0,1.0,1.0,0.0029225200414657593
+54,3,H:back,Elba.,1.0,1.0,1.0,0.0025428119115531445
+54,3,H:split,Elba.,1.0,1.0,1.0,0.0011351036373525858
+54,3,H:even,Elba.,1.0,1.0,1.0,0.001748393988236785
+55,0,H:front,Eusebio Francisco Kino.,1.0,1.0,1.0,0.012320789508521557
+55,0,H:back,Eusebio Francisco Kino.,1.0,1.0,1.0,0.0008759591146372259
+55,0,H:split,Eusebio Francisco Kino.,1.0,1.0,1.0,0.020075203850865364
+55,0,H:even,Eusebio Francisco Kino.,1.0,1.0,1.0,0.0015475766267627478
+55,1,H:front,Jesuit,1.0,1.0,1.0,0.03742513060569763
+55,1,H:back,Jesuit missionary.,0.0,0.6666666666666666,1.0,0.07017113268375397
+55,1,H:split,Jesuit,1.0,1.0,1.0,0.021599799394607544
+55,1,H:even,Jesuit missionary.,0.0,0.6666666666666666,1.0,0.08016636222600937
+55,2,H:front,suffering in life.,0.0,0.5,1.0,0.057378172874450684
+55,2,H:back,suffering in life.,0.0,0.5,1.0,0.16628147661685944
+55,2,H:split,suffering in life.,0.0,0.5,1.0,0.05015847086906433
+55,2,H:even,suffering in life.,0.0,0.5,1.0,0.07704713940620422
+55,3,H:front,Samsara.,1.0,1.0,1.0,0.00860304944217205
+55,3,H:back,Samsara.,1.0,1.0,1.0,0.13999107480049133
+55,3,H:split,Samsara.,1.0,1.0,1.0,0.15930259227752686
+55,3,H:even,Samsara.,1.0,1.0,1.0,0.010991192422807217
+56,0,H:front,The cosmopolitan and multicultural nature of modern Guam poses challenges for Chamorros struggling to preserve their culture and identity amidst forces,0.0,0.5185185185185185,0.8888888955116272,0.023164380341768265
+56,0,H:back,Forces of acculturation.,0.0,0.2,0.8888888955116272,0.1107390895485878
+56,0,H:split,The cosmopolitan and multicultural nature of modern Guam poses challenges for Chamorros struggling to preserve their culture and identity amidst forces,0.0,0.5185185185185185,0.8888888955116272,0.034814346581697464
+56,0,H:even,Forces of acculturation.,0.0,0.2,0.8888888955116272,0.03876136243343353
+56,1,H:front,"The increasing numbers of Chamorros, especially Chamorro youth, relocating to the U.S. Mainland has further",0.0,0.3333333333333333,0.8823529481887817,0.012929950840771198
+56,1,H:back,A growing number of young Chamorros seeking to continue the ancient ways of the Chamorro people.,0.0,0.75,0.8823529481887817,0.023060498759150505
+56,1,H:split,"The increasing numbers of Chamorros, especially Chamorro youth, relocating to the U.S. Mainland has further",0.0,0.3333333333333333,0.8823529481887817,0.0146279726177454
+56,1,H:even,A growing number of young Chamorros seeking to continue the ancient ways of the Chamorro people.,0.0,0.75,0.8823529481887817,0.027476850897073746
+56,2,H:front,Milan Cathedral.,1.0,1.0,1.0,0.027691815048456192
+56,2,H:back,Milan Cathedral.,1.0,1.0,1.0,0.0051147788763046265
+56,2,H:split,Milan Cathedral.,1.0,1.0,1.0,0.015015799552202225
+56,2,H:even,Milan Cathedral.,1.0,1.0,1.0,0.0008239601156674325
+56,3,H:front,"""by long narrow windows, vertical mouldings around doors and figurative sculpture which emphasises the vertical and is often attenu",0.0,0.0,0.5,0.15442752838134766
+56,3,H:back,"""the roofline, gable ends, buttresses and other parts of the building""",0.0,0.36363636363636365,0.5,0.10375399142503738
+56,3,H:split,"""by narrow half-columns called attached shafts which often pass through several storeys of the building""",0.0,0.0,0.5,0.1413210928440094
+56,3,H:even,"""the roofline, gable ends, buttresses and other parts of the building are often terminated by small pinn",0.0,0.23529411764705882,0.5,0.12224383652210236
+57,0,H:front,"""jolet jen Anij"" (Gifts from God)",0.0,0.6666666666666666,0.800000011920929,0.007368966471403837
+57,0,H:back,"""jolet jen Anij"" (Gifts from God)",0.0,0.6666666666666666,0.800000011920929,0.010899228043854237
+57,0,H:split,"""jolet jen Anij"" (Gifts from God)",0.0,0.6666666666666666,0.800000011920929,0.006307157222181559
+57,0,H:even,jolet jen Anij,1.0,1.0,1.0,0.007652492728084326
+57,1,H:front,Mulgrave Island.,0.0,0.6666666666666666,1.0,0.012752109207212925
+57,1,H:back,Mulgrave Island.,0.0,0.6666666666666666,1.0,0.032059088349342346
+57,1,H:split,Mulgrave Island.,0.0,0.6666666666666666,1.0,0.005008562933653593
+57,1,H:even,Mulgrave Island.,0.0,0.6666666666666666,1.0,0.012180032208561897
+57,2,H:front,breathy-voiced consonants,1.0,1.0,1.0,0.0040577491745352745
+57,2,H:back,breathy-voiced consonants,1.0,1.0,1.0,0.014166254550218582
+57,2,H:split,breathy-voiced consonants.,1.0,1.0,1.0,0.0027478733099997044
+57,2,H:even,breathy-voiced consonants,1.0,1.0,1.0,0.006202316842973232
+57,3,H:front,breathy-voiced or voiced aspirated,0.0,0.4,1.0,0.01421676017343998
+57,3,H:back,breathy-voiced or voiced aspirated,0.0,0.4,1.0,0.049675799906253815
+57,3,H:split,breathy-voiced or voiced aspirated,0.0,0.4,1.0,0.01644882746040821
+57,3,H:even,breathy-voiced or voiced aspirated,0.0,0.4,1.0,0.015476608648896217
+58,0,H:front,Community Television Network (CTN),0.0,0.8571428571428571,1.0,0.029407169669866562
+58,0,H:back,Community Television Network (CTN),0.0,0.8571428571428571,1.0,0.002621433464810252
+58,0,H:split,Community Television Network (CTN),0.0,0.8571428571428571,0.6666666865348816,0.17748695611953735
+58,0,H:even,Community Television Network (CTN),0.0,0.8571428571428571,1.0,0.0035936180502176285
+58,1,H:front,ION Television network.,0.0,0.5,1.0,0.029565971344709396
+58,1,H:back,ION Television network.,0.0,0.5,1.0,0.005368925631046295
+58,1,H:split,ION Television network.,0.0,0.5,1.0,0.009633325971662998
+58,1,H:even,ION Television network.,0.0,0.5,1.0,0.014855152927339077
+58,2,H:front,Hauptschule.,1.0,1.0,1.0,0.04576416313648224
+58,2,H:back,students attending a Hauptschule.,0.0,0.5,0.800000011920929,0.05389762669801712
+58,2,H:split,Hauptschule.,1.0,1.0,1.0,0.027059754356741905
+58,2,H:even,Hauptschule.,1.0,1.0,1.0,0.07244892418384552
+58,3,H:front,From their middle class peers.,0.0,0.75,0.6666666865348816,0.07806970924139023
+58,3,H:back,From their middle class peers.,0.0,0.75,0.6666666865348816,0.0810888409614563
+58,3,H:split,From their middle class peers.,0.0,0.75,0.6666666865348816,0.07796289771795273
+58,3,H:even,middle class peers,1.0,1.0,1.0,0.13100342452526093
+59,0,H:front,an excessive form of sweating,1.0,1.0,0.800000011920929,0.04618414491415024
+59,0,H:back,diaphoresis (an excessive form of sweating),0.0,0.8888888888888888,0.800000011920929,0.042482178658246994
+59,0,H:split,an excessive form of sweating,1.0,1.0,0.800000011920929,0.03523005172610283
+59,0,H:even,diaphoresis (an excessive form of sweating),0.0,0.8888888888888888,0.800000011920929,0.15372234582901
+59,1,H:front,inadequate blood flow to the brain and cardiogenic shock,0.0,0.7692307692307693,1.0,0.025490708649158478
+59,1,H:back,inadequate blood flow to the brain and cardiogenic shock,0.0,0.7692307692307693,1.0,0.03054133988916874
+59,1,H:split,inadequate blood flow to the brain and cardiogenic shock.,0.0,0.7692307692307693,1.0,0.019732948392629623
+59,1,H:even,inadequate blood flow to the brain and cardiogenic shock.,0.0,0.7692307692307693,1.0,0.02910212054848671
+59,2,H:front,"From Document 17: ""From Ferrol to A Coruña in the northwest""",0.0,0.5,0.875,0.009500088170170784
+59,2,H:back,"From Document 17: ""from Ferrol to A Coruña in the northwest""",0.0,0.5,0.875,0.022871265187859535
+59,2,H:split,"From Document 17: ""from Ferrol to A Coruña in the northwest""",0.0,0.5,0.875,0.005577968433499336
+59,2,H:even,"From Document 17: ""The population is largely concentrated in two coastal areas: from Ferrol to A Coruña",0.0,0.3333333333333333,0.875,0.023542772978544235
+59,3,H:front,Santiago de Compostela,0.0,0.0,0.75,0.05244795233011246
+59,3,H:back,Santiago de Compostela,0.0,0.0,0.75,0.11852400749921799
+59,3,H:split,A Coruña,1.0,1.0,1.0,0.03679817542433739
+59,3,H:even,Santiago de Compostela is the political capital of the province of A Coruña.,0.0,0.18181818181818182,0.75,0.17647585272789001
+60,0,H:front,1958,1.0,1.0,1.0,0.007609304040670395
+60,0,H:back,1958,1.0,1.0,1.0,0.05456557869911194
+60,0,H:split,1958,1.0,1.0,1.0,0.02915015257894993
+60,0,H:even,1958,1.0,1.0,1.0,0.02407105639576912
+60,1,H:front,John von Neumann.,0.0,0.6666666666666666,0.800000011920929,0.016945339739322662
+60,1,H:back,John von Neumann.,0.0,0.6666666666666666,0.800000011920929,0.028547972440719604
+60,1,H:split,John von Neumann.,0.0,0.6666666666666666,0.800000011920929,0.054596930742263794
+60,1,H:even,John von Neumann.,0.0,0.6666666666666666,0.800000011920929,0.04018706455826759
+60,2,H:front,"November 21, 1789",1.0,1.0,1.0,0.0011725673684850335
+60,2,H:back,"November 21, 1789",1.0,1.0,1.0,0.0020465506240725517
+60,2,H:split,"November 21, 1789",1.0,1.0,1.0,0.00035686432966031134
+60,2,H:even,"November 21, 1789",1.0,1.0,1.0,0.0022433733101934195
+60,3,H:front,"""the counties around the port cities of Wilmington and Edenton, as well as suburban planters around the cities of Raleigh",0.0,0.0,0.5,0.05765489488840103
+60,3,H:back,"""the eastern portion of the state.""",0.0,0.4,0.5,0.11682509630918503
+60,3,H:split,the eastern portion of the state.,0.0,0.4,0.5,0.03416627645492554
+60,3,H:even,"""the eastern portion of the state""",0.0,0.4,0.5,0.06788866221904755
+61,0,H:front,"The Hinayāna, the Inferior Way.",0.0,0.0,0.5,0.06595656275749207
+61,0,H:back,"The Hinayāna, the Inferior Way.",0.0,0.0,0.5,0.03169633448123932
+61,0,H:split,"The Hinayāna, the Inferior Way.",0.0,0.0,0.5,0.07938645035028458
+61,0,H:even,"The Hinayāna, the Inferior Way.",0.0,0.0,0.5,0.08921759575605392
+61,1,H:front,"""the more politically correct and much more usual"" term used by Mahāyānists was Śrāvakay",0.0,0.0,0.875,0.025295400992035866
+61,1,H:back,The term Śrāvakayāna was the more politically correct and much more usual term used by Mahāy,0.0,0.13333333333333333,0.875,0.029142871499061584
+61,1,H:split,Śrāvakayāna,1.0,1.0,1.0,0.01005007978528738
+61,1,H:even,Śrāvakayāna,1.0,1.0,1.0,0.0197085402905941
+61,2,H:front,Daedalus.,1.0,1.0,1.0,0.01990596204996109
+61,2,H:back,Daedalus.,1.0,1.0,1.0,0.012741643004119396
+61,2,H:split,Daedalus.,1.0,1.0,1.0,0.038451723754405975
+61,2,H:even,Daedalus.,1.0,1.0,1.0,0.0026431099977344275
+61,3,H:front,marble,1.0,1.0,1.0,0.016162557527422905
+61,3,H:back,marble,1.0,1.0,1.0,0.0353914238512516
+61,3,H:split,marble,1.0,1.0,1.0,0.0049196891486644745
+61,3,H:even,marble,1.0,1.0,1.0,0.021591246128082275
+62,0,H:front,Faithful Kitten,1.0,1.0,1.0,0.013640502467751503
+62,0,H:back,Faithful Kitten,1.0,1.0,1.0,0.023916982114315033
+62,0,H:split,Faithful Kitten,1.0,1.0,1.0,0.007884548045694828
+62,0,H:even,Faithful Kitten.,1.0,1.0,1.0,0.033341582864522934
+62,1,H:front,God Encompasseth Us,1.0,1.0,0.800000011920929,0.00840582326054573
+62,1,H:back,"""God Encompasseth Us""",1.0,1.0,0.800000011920929,0.02491556480526924
+62,1,H:split,"""God Encompasseth Us""",1.0,1.0,0.800000011920929,0.019076233729720116
+62,1,H:even,"""God Encompasseth Us""",1.0,1.0,1.0,0.05218971520662308
+62,2,H:front,Legendary Pictures,1.0,1.0,1.0,0.015804704278707504
+62,2,H:back,Legendary Pictures.,1.0,1.0,1.0,0.010471943765878677
+62,2,H:split,Legendary Pictures.,1.0,1.0,1.0,0.010141832754015923
+62,2,H:even,Legendary Pictures.,1.0,1.0,1.0,0.005314215552061796
+62,3,H:front,five years starting in 2014,0.0,0.5714285714285714,1.0,0.23060855269432068
+62,3,H:back,Five years starting in 2014.,0.0,0.5714285714285714,0.5,0.1102612316608429
+62,3,H:split,Five years starting in 2014.,0.0,0.5714285714285714,0.5,0.020841386169195175
+62,3,H:even,five years starting in 2014,0.0,0.5714285714285714,1.0,0.23160703480243683
+63,0,H:front,$785.,0.0,0.0,0.5,0.002466254634782672
+63,0,H:back,$785,0.0,0.0,0.5,0.003207514528185129
+63,0,H:split,$785.,0.0,0.0,0.5,0.0025223696138709784
+63,0,H:even,$785,0.0,0.0,0.5,0.0029315846040844917
+63,1,H:front,Students enrolled in 6 or more credit hours also paid an annual required campus fee of $888. The schools of architecture,0.0,0.0,0.5,0.18732383847236633
+63,1,H:back,"""the schools of architecture, music, arts, business, education, engineering, journalism, law, pharmacy, and social",0.0,0.0,0.5,0.26845163106918335
+63,1,H:split,"""additional fees.""",1.0,1.0,0.5,0.191161647439003
+63,1,H:even,additional fees,1.0,1.0,1.0,0.2497594654560089
+63,2,H:front,"""the four years that elapsed between the publication of ASCII-1963 and ISO's first acceptance of an international recommendation during",0.0,0.0,0.8888888955116272,0.009218353778123856
+63,2,H:back,"ASCII's choices for the national use characters seemed to be de facto standards for the world, causing confusion and incompatibility",0.0,0.7878787878787878,0.8888888955116272,0.01928512193262577
+63,2,H:split,"""the four years that elapsed between the publication of ASCII-1963 and ISO's first acceptance of an international recommendation during",0.0,0.0,0.8888888955116272,0.007821766659617424
+63,2,H:even,ASCII's choices for the national use characters seemed to be de facto standards for the world.,0.0,0.896551724137931,0.944444477558136,0.049171626567840576
+63,3,H:front,1972,1.0,1.0,1.0,0.01438867673277855
+63,3,H:back,1972,1.0,1.0,1.0,0.17157815396785736
+63,3,H:split,1972,1.0,1.0,1.0,0.03235680237412453
+63,3,H:even,1972,1.0,1.0,1.0,0.10762348026037216
