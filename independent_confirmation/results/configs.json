@@ -1,0 +1,454 @@
+{
+ "rotation_seeds": [
+  13007,
+  27183,
+  59359
+ ],
+ "rule": "B = round(0.05 * (Na + Lmax)) - Lmax",
+ "budget_over_article_tokens": {
+  "mean": 0.04377954481054152,
+  "min": 0.041383065613939556,
+  "max": 0.046225382932166305
+ },
+ "share_of_prompt_4bit_mean": 0.05000088497427171,
+ "rounding_error_tokens_max_abs": 0.5,
+ "k_positions": {
+  "B": "B in every layer and head, K and V",
+  "C": "2B for K, 0 for V",
+  "D": "round(1.5B) for K, 2B - round(1.5B) for V"
+ },
+ "static_A": {
+  "13007": {
+   "article_tokens": 3705,
+   "budget": 163,
+   "slots": [
+    {
+     "layer": 10,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 2,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 5,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 7,
+     "fill": 1.0
+    },
+    {
+     "layer": 15,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 17,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 5,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 22,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 22,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 23,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 24,
+     "kv": "K",
+     "head": 5,
+     "fill": 0.5313
+    },
+    {
+     "layer": 24,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 25,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 25,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 27,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    }
+   ]
+  },
+  "27183": {
+   "article_tokens": 3705,
+   "budget": 163,
+   "slots": [
+    {
+     "layer": 5,
+     "kv": "K",
+     "head": 2,
+     "fill": 1.0
+    },
+    {
+     "layer": 9,
+     "kv": "K",
+     "head": 7,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 2,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 7,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 17,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 5,
+     "fill": 0.5313
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 22,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 22,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 24,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 25,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 26,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 27,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 28,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 30,
+     "kv": "K",
+     "head": 2,
+     "fill": 1.0
+    }
+   ]
+  },
+  "59359": {
+   "article_tokens": 3705,
+   "budget": 163,
+   "slots": [
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 2,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 13,
+     "kv": "K",
+     "head": 5,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 14,
+     "kv": "K",
+     "head": 7,
+     "fill": 1.0
+    },
+    {
+     "layer": 15,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 0,
+     "fill": 1.0
+    },
+    {
+     "layer": 16,
+     "kv": "K",
+     "head": 4,
+     "fill": 1.0
+    },
+    {
+     "layer": 17,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 17,
+     "kv": "K",
+     "head": 7,
+     "fill": 1.0
+    },
+    {
+     "layer": 18,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 18,
+     "kv": "K",
+     "head": 5,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 5,
+     "fill": 1.0
+    },
+    {
+     "layer": 20,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 22,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 24,
+     "kv": "K",
+     "head": 6,
+     "fill": 1.0
+    },
+    {
+     "layer": 25,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    },
+    {
+     "layer": 25,
+     "kv": "K",
+     "head": 3,
+     "fill": 1.0
+    },
+    {
+     "layer": 26,
+     "kv": "K",
+     "head": 3,
+     "fill": 0.5313
+    },
+    {
+     "layer": 27,
+     "kv": "K",
+     "head": 1,
+     "fill": 1.0
+    }
+   ]
+  }
+ }
+}

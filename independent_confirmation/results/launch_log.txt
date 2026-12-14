@@ -1,0 +1,19 @@
+03:55 {'sens': 0, 'test': 0} workers 0
+03:56 started worker 1 on GPU-74d97f46
+03:56 started worker 2 on GPU-01fe0496
+03:58 {'sens': 6, 'test': 0} workers 2
+04:01 {'sens': 47, 'test': 0} workers 2
+04:02 wrote tables.pt
+04:04 {'sens': 64, 'test': 12} workers 2
+04:07 {'sens': 64, 'test': 33} workers 2
+04:10 {'sens': 64, 'test': 54} workers 2
+04:13 {'sens': 64, 'test': 76} workers 2
+04:16 {'sens': 64, 'test': 96} workers 2
+04:19 {'sens': 64, 'test': 118} workers 2
+04:22 {'sens': 64, 'test': 137} workers 2
+04:25 {'sens': 64, 'test': 159} workers 2
+04:28 {'sens': 64, 'test': 180} workers 2
+04:32 {'sens': 64, 'test': 202} workers 2
+04:35 {'sens': 64, 'test': 223} workers 2
+04:38 {'sens': 64, 'test': 243} workers 2
+04:38 finished {'sens': 64, 'test': 247}
