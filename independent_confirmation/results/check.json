@@ -1,0 +1,55 @@
+{
+ "rotation_777_matches_old_code": true,
+ "rotation_sign_difference": {
+  "4242-777": 0.49853515625,
+  "4242-13007": 0.5113525390625,
+  "4242-27183": 0.503173828125,
+  "4242-59359": 0.502685546875,
+  "777-13007": 0.5096435546875,
+  "777-27183": 0.503662109375,
+  "777-59359": 0.501220703125,
+  "13007-27183": 0.5008544921875,
+  "13007-59359": 0.4947509765625,
+  "27183-59359": 0.50244140625
+ },
+ "sensitivity_max_rel_diff": 0.010146999689834787,
+ "sensitivity_mask_overlap_min": 0.9622478485107422,
+ "seconds_per_old_article_2_seeds": 10.865961402654648,
+ "reproduction": {
+  "A": {
+   "n": 64,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  },
+  "B": {
+   "n": 64,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  },
+  "C": {
+   "n": 64,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  },
+  "D": {
+   "n": 64,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  },
+  "U_4242": {
+   "n": 32,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  },
+  "U_777": {
+   "n": 32,
+   "pred_differ": 0,
+   "max_abs_kl_diff": 0.0
+  }
+ },
+ "padding": {
+  "same_pred": true,
+  "abs_kl_diff": 0.0
+ },
+ "peak_gib": 20.783579349517822
+}
