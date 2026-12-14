@@ -1,0 +1,18 @@
+02:23 {'sens': 0, 'calib': 0, 'test': 0} workers 0
+02:24 started worker 1 on GPU-384b6377
+02:24 started worker 2 on GPU-5a370f20
+02:24 started worker 3 on GPU-bc868077
+02:24 started worker 4 on GPU-f4871bda
+02:27 wrote tables.pt
+02:28 {'sens': 64, 'calib': 5, 'test': 0} workers 4
+02:33 {'sens': 64, 'calib': 63, 'test': 0} workers 4
+selection {'E_variant': 'norm', 'primary_static': 'B', 'primary_new_dynamic': 'E', 'primary_dynamic': 'E', 'calib_kl': {'joint:full': 0.13771272174636806, 'A': 0.1889197377772689, 'B': 0.1254723596872509, 'Dyn': 0.07440151356630054, 'C': 0.07849637353018579, 'D': 0.07006255819544549, 'E-raw': 0.06163219468589887, 'E-norm': 0.061334317547263595, 'E-chunk': 0.06783298938771054, 'F': 0.08311071066526665, 'SR': 0.3158572846491552}}
+02:33 wrote selection.json
+02:38 {'sens': 64, 'calib': 64, 'test': 85} workers 4
+02:43 {'sens': 64, 'calib': 64, 'test': 183} workers 4
+02:48 {'sens': 64, 'calib': 64, 'test': 280} workers 4
+02:53 {'sens': 64, 'calib': 64, 'test': 373} workers 4
+02:58 {'sens': 64, 'calib': 64, 'test': 469} workers 4
+03:01 worker ended rc 0
+03:01 worker ended rc 0
+03:01 finished {'sens': 64, 'calib': 64, 'test': 512}
