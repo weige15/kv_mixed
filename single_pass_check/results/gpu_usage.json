@@ -1,0 +1,51 @@
+{
+ "wall_minutes": 16.216232311725616,
+ "limit_minutes": 20,
+ "gpu_minutes_process": 36.40220330158869,
+ "article_minutes": 26.228840017318724,
+ "gpus_used": 6,
+ "plan": {
+  "n": 128,
+  "seconds_per_article": 11.974077701568604,
+  "gpus": 4,
+  "remaining": 713.0568120479584,
+  "projected": 443.1704864501953
+ },
+ "workers": [
+  {
+   "mode": "pilot",
+   "minutes": 2.66,
+   "rc": 0
+  },
+  {
+   "mode": "diag",
+   "minutes": 0.05,
+   "rc": 75
+  },
+  {
+   "mode": "diag",
+   "minutes": 1.57,
+   "rc": 0
+  },
+  {
+   "mode": "run",
+   "minutes": 8.07,
+   "rc": 0
+  },
+  {
+   "mode": "run",
+   "minutes": 8.09,
+   "rc": 0
+  },
+  {
+   "mode": "run",
+   "minutes": 7.89,
+   "rc": 0
+  },
+  {
+   "mode": "run",
+   "minutes": 8.07,
+   "rc": 0
+  }
+ ]
+}

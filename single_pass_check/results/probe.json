@@ -1,0 +1,44 @@
+{
+ "cache_max_diff": 0.0071428571827709675,
+ "identity_pred_differ": 0,
+ "identity_kl": 0.00021889363415539265,
+ "joint_argmax_differ": 0,
+ "joint_max_dlogp": 0.24202489852905273,
+ "causality": {
+  "4": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  },
+  "8": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  },
+  "16": {
+   "earlier_layers_bitwise_equal": true,
+   "later_layers_changed": true,
+   "early_mask_equal": true,
+   "local_mask_earlier_layers_equal": true
+  }
+ },
+ "plumbing_seconds": 13.272736072540283,
+ "seconds": [
+  16.428893089294434,
+  13.65335202217102,
+  10.471527338027954,
+  15.877206087112427,
+  11.974077701568604,
+  13.99462628364563,
+  11.13208556175232,
+  11.366322994232178
+ ],
+ "scores_differ": 0,
+ "old_kl_max_diff": 2.9802322387695312e-08,
+ "first_token_differ": 0,
+ "first_kl_max": 0.0,
+ "pad_differ": 0,
+ "passed": false
+}
