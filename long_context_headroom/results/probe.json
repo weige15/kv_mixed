@@ -1,0 +1,25 @@
+{
+ "qkv_max_diff": 0.0078125,
+ "exact_pred_differ": 0,
+ "scores_differ": 0,
+ "cells_differ": 0,
+ "exact_pred_differ_4k": 0,
+ "quant_pairs": 128,
+ "quant_pred_same": 123,
+ "sec16": [
+  80.28111863136292,
+  52.37006139755249,
+  57.72632074356079,
+  65.6018271446228
+ ],
+ "sec4": [
+  38.084901571273804,
+  27.731451272964478,
+  21.125413179397583,
+  36.17104530334473
+ ],
+ "peak_gib": 19.229897499084473,
+ "quant_pred_agreement": 0.9609375,
+ "quant_mean_abs_dkl": 0.0008849055747902623,
+ "passed": true
+}

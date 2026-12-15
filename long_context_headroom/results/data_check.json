@@ -1,0 +1,26 @@
+{
+ "rebuilt_test_identical": true,
+ "articles": 64,
+ "pool_paragraphs": 8755,
+ "na_min": 16005,
+ "na_max": 16459,
+ "na_mean": 16116.78125,
+ "answer_quarter_counts": {
+  "32": [
+   32,
+   32,
+   32,
+   32
+  ],
+  "64": [
+   64,
+   64,
+   64,
+   64
+  ]
+ },
+ "distractors_mean": 77.140625,
+ "questions_with_answer_in_other_4k_docs": 5,
+ "distractors_with_answer_text": 0,
+ "long16k_sha256": "e4e696fdb5f3ad00646578ed3118813c7d630e18e2572bfc3b5cbf48937249b1"
+}

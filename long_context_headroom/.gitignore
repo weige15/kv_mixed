@@ -1,0 +1,6 @@
+# regenerable or duplicated elsewhere
+work/
+report_template.md
+lcreport.py
+results/tables.md
+results/gpu_usage.json
